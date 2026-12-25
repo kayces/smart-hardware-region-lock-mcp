@@ -4,6 +4,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-0f766e.svg)](LICENSE)
 [![Node.js >= 18](https://img.shields.io/badge/Node.js-%3E%3D18-1d4ed8.svg)](package.json)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-kayces-smart-hardware-region-lock-mcp-98a081aa/badge.svg)](https://www.tensorblock.co/mcp/servers/github-kayces-smart-hardware-region-lock-mcp-98a081aa)
+
 A zero-dependency local **Model Context Protocol (MCP)** `stdio` server for hardware buyers, smart-home integrators, and AI coding/shopping assistants — auditing **159 China vs. Global smart hardware SKUs** for `+86`/IP region-lock bricks, **49 cross-generational spare-part BOMs**, and **code-referenced residential electrical, backup-power, 12V & wind/snow engineering sizing**.
 
 Runs 100% offline on standard Node.js (`>= 18.0.0`) with **zero external npm packages**, zero API keys, and zero network egress.
