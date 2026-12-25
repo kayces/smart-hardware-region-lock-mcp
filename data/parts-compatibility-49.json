@@ -1,0 +1,2648 @@
+[
+  {
+    "id": "roborock-27l-qrevo-saros-bag",
+    "brand": "Roborock",
+    "part_type": "dust-bag",
+    "part_type_label": "Dust Bags",
+    "name": "Roborock 2.7L Narrow-Collar Disposable Dust Bags (6-Pack)",
+    "oem_sku": "SDCD05RR/Qrevo & S8 MaxV & Saros Dock Series",
+    "price_usd": 22,
+    "replace_cycle": "Every 6\u20138 weeks (approx. 60 days per bag)",
+    "compatible_model_count": 9,
+    "compatible_models": [
+      {
+        "id": "roborock-saros-10",
+        "global_name": "Roborock Saros 10",
+        "cn_name": "Roborock G30",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/roborock-saros-10-vs-g30"
+      },
+      {
+        "id": "roborock-saros-10r",
+        "global_name": "Roborock Saros 10R",
+        "cn_name": "Roborock G20S Ultra/G30S",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/roborock-saros-10r-vs-g20s-ultra"
+      },
+      {
+        "id": "roborock-saros-z70",
+        "global_name": "Roborock Saros Z70",
+        "cn_name": "Roborock G30 Space",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/roborock-saros-z70-vs-g30-space"
+      },
+      {
+        "id": "roborock-qrevo-curv",
+        "global_name": "Roborock Qrevo Curv",
+        "cn_name": "Roborock P20 Pro",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/roborock-qrevo-curv-vs-p20-pro"
+      },
+      {
+        "id": "roborock-qrevo-edge",
+        "global_name": "Roborock Qrevo Edge",
+        "cn_name": "Roborock P20 Pro Standard Dock",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/roborock-qrevo-edge-vs-p20-pro"
+      },
+      {
+        "id": "roborock-qrevo-slim",
+        "global_name": "Roborock Qrevo Slim",
+        "cn_name": "Roborock V20",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/roborock-qrevo-slim-vs-v20"
+      },
+      {
+        "id": "roborock-qrevo-master",
+        "global_name": "Roborock Qrevo Master",
+        "cn_name": "Roborock P10S Pro",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/roborock-qrevo-master-vs-p10s-pro"
+      },
+      {
+        "id": "roborock-qrevo-pro",
+        "global_name": "Roborock Qrevo Pro",
+        "cn_name": "Roborock P10 Pro",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/roborock-qrevo-pro-vs-p10-pro"
+      },
+      {
+        "id": "roborock-s8-maxv-ultra",
+        "global_name": "Roborock S8 MaxV Ultra",
+        "cn_name": "Roborock G20S",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/roborock-s8-maxv-ultra-vs-g20s"
+      }
+    ],
+    "fit_verdict": "100% physical collar snap-fit across ALL Qrevo docks, S8 MaxV Ultra, and 2025 Saros 10/10R/Z70 docks. Buying multi-packs labeled for 'Qrevo Series' saves 35%\u201345% over Saros-branded boxes.",
+    "trap_warning": "DO NOT buy dust bags labeled for 'Roborock S7 MaxV Ultra/S8 Pro Ultra/Q5+/Q8 Max+'! Older S7/S8 Pro bags use a wider square plastic sliding card that physically refuses to insert into Qrevo, S8 MaxV, or Saros slots.",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "roborock-duodivide-brush",
+    "brand": "Roborock",
+    "part_type": "main-brush",
+    "part_type_label": "Main Roller Brushes",
+    "name": "Roborock DuoDivide Zero-Tangle Split Main Brush",
+    "oem_sku": "DuoDivide Anti-Tangle Roller (Curv/Edge/Saros Platform)",
+    "price_usd": 29,
+    "replace_cycle": "Every 6\u201312 months",
+    "compatible_model_count": 5,
+    "compatible_models": [
+      {
+        "id": "roborock-saros-10",
+        "global_name": "Roborock Saros 10",
+        "cn_name": "Roborock G30",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/roborock-saros-10-vs-g30"
+      },
+      {
+        "id": "roborock-saros-10r",
+        "global_name": "Roborock Saros 10R",
+        "cn_name": "Roborock G20S Ultra/G30S",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/roborock-saros-10r-vs-g20s-ultra"
+      },
+      {
+        "id": "roborock-saros-z70",
+        "global_name": "Roborock Saros Z70",
+        "cn_name": "Roborock G30 Space",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/roborock-saros-z70-vs-g30-space"
+      },
+      {
+        "id": "roborock-qrevo-curv",
+        "global_name": "Roborock Qrevo Curv",
+        "cn_name": "Roborock P20 Pro",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/roborock-qrevo-curv-vs-p20-pro"
+      },
+      {
+        "id": "roborock-qrevo-edge",
+        "global_name": "Roborock Qrevo Edge",
+        "cn_name": "Roborock P20 Pro Standard Dock",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/roborock-qrevo-edge-vs-p20-pro"
+      }
+    ],
+    "fit_verdict": "100% interchangeable across Qrevo Curv, Qrevo Edge, Saros 10, Saros 10R, and Saros Z70. Spiral split blades channel long hair into the central gap with 0% end-axle tangling.",
+    "trap_warning": "NOT compatible with S8 MaxV Ultra, Qrevo Master, or Qrevo Slim (which use twin counter-rotating DuoRoller Riser brushes) and NOT compatible with Qrevo Pro (single full-width rubber roller). Wrong gearbox lug will jam!",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "roborock-duoroller-riser",
+    "brand": "Roborock",
+    "part_type": "main-brush",
+    "part_type_label": "Main Roller Brushes",
+    "name": "Roborock DuoRoller Riser Counter-Rotating Dual Rubber Brush Pair",
+    "oem_sku": "DuoRoller Pair (S8 MaxV/Qrevo Master/Qrevo Slim)",
+    "price_usd": 32,
+    "replace_cycle": "Every 6\u201312 months",
+    "compatible_model_count": 3,
+    "compatible_models": [
+      {
+        "id": "roborock-s8-maxv-ultra",
+        "global_name": "Roborock S8 MaxV Ultra",
+        "cn_name": "Roborock G20S",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/roborock-s8-maxv-ultra-vs-g20s"
+      },
+      {
+        "id": "roborock-qrevo-master",
+        "global_name": "Roborock Qrevo Master",
+        "cn_name": "Roborock P10S Pro",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/roborock-qrevo-master-vs-p10s-pro"
+      },
+      {
+        "id": "roborock-qrevo-slim",
+        "global_name": "Roborock Qrevo Slim",
+        "cn_name": "Roborock V20",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/roborock-qrevo-slim-vs-v20"
+      }
+    ],
+    "fit_verdict": "Matched red + grey counter-rotating dual all-rubber rollers fit S8 MaxV Ultra, Qrevo Master, and Qrevo Slim brush cages.",
+    "trap_warning": "DO NOT order DuoDivide (Curv/Saros) or single Qrevo Pro brushes for these three models\u2014they require a paired two-axle dual-roller cartridge.",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "roborock-qrevo-spinning-mops",
+    "brand": "Roborock",
+    "part_type": "mop-pad",
+    "part_type_label": "Mop Pads & Rollers",
+    "name": "Roborock 135mm Dual-Spinning Microfiber Mop Pads (4\u20136 Pair Pack)",
+    "oem_sku": "SXTB04RR/Qrevo & Saros 10R Rotating Mop Cloths",
+    "price_usd": 19,
+    "replace_cycle": "Every 2\u20133 months (machine wash weekly)",
+    "compatible_model_count": 7,
+    "compatible_models": [
+      {
+        "id": "roborock-saros-10r",
+        "global_name": "Roborock Saros 10R",
+        "cn_name": "Roborock G20S Ultra/G30S",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/roborock-saros-10r-vs-g20s-ultra"
+      },
+      {
+        "id": "roborock-saros-z70",
+        "global_name": "Roborock Saros Z70",
+        "cn_name": "Roborock G30 Space",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/roborock-saros-z70-vs-g30-space"
+      },
+      {
+        "id": "roborock-qrevo-curv",
+        "global_name": "Roborock Qrevo Curv",
+        "cn_name": "Roborock P20 Pro",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/roborock-qrevo-curv-vs-p20-pro"
+      },
+      {
+        "id": "roborock-qrevo-edge",
+        "global_name": "Roborock Qrevo Edge",
+        "cn_name": "Roborock P20 Pro Standard Dock",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/roborock-qrevo-edge-vs-p20-pro"
+      },
+      {
+        "id": "roborock-qrevo-slim",
+        "global_name": "Roborock Qrevo Slim",
+        "cn_name": "Roborock V20",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/roborock-qrevo-slim-vs-v20"
+      },
+      {
+        "id": "roborock-qrevo-master",
+        "global_name": "Roborock Qrevo Master",
+        "cn_name": "Roborock P10S Pro",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/roborock-qrevo-master-vs-p10s-pro"
+      },
+      {
+        "id": "roborock-qrevo-pro",
+        "global_name": "Roborock Qrevo Pro",
+        "cn_name": "Roborock P10 Pro",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/roborock-qrevo-pro-vs-p10-pro"
+      }
+    ],
+    "fit_verdict": "100% Velcro-disc compatible across ALL spinning-mop Roborock models (entire Qrevo family plus Saros 10R and Saros Z70).",
+    "trap_warning": "DO NOT buy these circular spinning pads for Roborock Saros 10 (non-R) or S8 MaxV Ultra! Saros 10 and S8 MaxV Ultra use a flat wedge VibraRise sonic scrubbing pad, NOT dual round spinning discs.",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "roborock-vibrarise-sonic-mop",
+    "brand": "Roborock",
+    "part_type": "mop-pad",
+    "part_type_label": "Mop Pads & Rollers",
+    "name": "Roborock VibraRise Sonic Flat Mop Cloth + Mini Edge Mop Kit",
+    "oem_sku": "VibraRise 3.0/4.0 Flat Wedge Pad + Side Edge Pad",
+    "price_usd": 24,
+    "replace_cycle": "Every 2\u20133 months",
+    "compatible_model_count": 2,
+    "compatible_models": [
+      {
+        "id": "roborock-saros-10",
+        "global_name": "Roborock Saros 10",
+        "cn_name": "Roborock G30",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/roborock-saros-10-vs-g30"
+      },
+      {
+        "id": "roborock-s8-maxv-ultra",
+        "global_name": "Roborock S8 MaxV Ultra",
+        "cn_name": "Roborock G20S",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/roborock-s8-maxv-ultra-vs-g20s"
+      }
+    ],
+    "fit_verdict": "Designed specifically for Roborock's flat sonic scrubbing flagships paired with the small circular FlexiArm/edge side mop disc.",
+    "trap_warning": "Verify exact sub-variant: Saros 10 uses the detachable VibraRise 4.0 bracket pad while S8 MaxV Ultra uses the slide-in VibraRise 3.0 dual-zone track pad (older S7 single-zone pads block the dual vibration split!).",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "dreame-32l-dustbag",
+    "brand": "Dreame",
+    "part_type": "dust-bag",
+    "part_type_label": "Dust Bags",
+    "name": "Dreame/Mova 3.2L Auto-Empty Base Station Dust Bags (6\u201310 Pack)",
+    "oem_sku": "RDB8/3.2L Universal X & L Series Bag",
+    "price_usd": 21,
+    "replace_cycle": "Every 8\u201310 weeks",
+    "compatible_model_count": 5,
+    "compatible_models": [
+      {
+        "id": "dreame-x50-ultra",
+        "global_name": "Dreame X50 Ultra",
+        "cn_name": "Dreame X50/X50 Pro",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/dreame-x50-ultra-chinese-version-region-lock"
+      },
+      {
+        "id": "dreame-x40-ultra",
+        "global_name": "Dreame X40 Ultra",
+        "cn_name": "Dreame X40/S40",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/dreame-x40-ultra-vs-s40-reliability"
+      },
+      {
+        "id": "dreame-l40-ultra",
+        "global_name": "Dreame L40 Ultra",
+        "cn_name": "Dreame S30 Pro Ultra",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/dreame-l40-ultra-vs-s30-pro-ultra"
+      },
+      {
+        "id": "dreame-l10s-pro-ultra",
+        "global_name": "Dreame L10s Pro Ultra Heat",
+        "cn_name": "Dreame S10 Pro Ultra",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/dreame-l10s-pro-ultra-vs-s10-pro-ultra"
+      },
+      {
+        "id": "mova-p50-pro-ultra",
+        "global_name": "Mova P50 Pro Ultra",
+        "cn_name": "Mova P50 Pro Ultra/Dreame Sub-Brand Line (Mova P50 Pro Ultra)",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/mova-p50-pro-ultra-vs-dreame-l40-ultra"
+      }
+    ],
+    "fit_verdict": "100% cross-compatible 3.2L intake collar across Dreame X50 Ultra, X40 Ultra, L40 Ultra, L10s Pro Ultra Heat, and sub-brand Mova P50 Pro Ultra. Value multi-packs for L10s/X40 fit X50 Ultra directly!",
+    "trap_warning": "Avoid older 3.0L Dreame Z10 Pro/D10 Plus bags\u2014their cardboard collar tab height differs and won't trigger the base-station bag-presence microswitch.",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "dreame-tricut-brush",
+    "brand": "Dreame",
+    "part_type": "main-brush",
+    "part_type_label": "Main Roller Brushes",
+    "name": "Dreame TriCut Hair-Cutting Anti-Tangle Roller Brush 2.0",
+    "oem_sku": "RMB7/TriCut Brush 2.0",
+    "price_usd": 39,
+    "replace_cycle": "Every 6\u201312 months (clean blade slots monthly)",
+    "compatible_model_count": 4,
+    "compatible_models": [
+      {
+        "id": "dreame-x40-ultra",
+        "global_name": "Dreame X40 Ultra",
+        "cn_name": "Dreame X40/S40",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/dreame-x40-ultra-vs-s40-reliability"
+      },
+      {
+        "id": "dreame-l40-ultra",
+        "global_name": "Dreame L40 Ultra",
+        "cn_name": "Dreame S30 Pro Ultra",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/dreame-l40-ultra-vs-s30-pro-ultra"
+      },
+      {
+        "id": "dreame-l10s-pro-ultra",
+        "global_name": "Dreame L10s Pro Ultra Heat",
+        "cn_name": "Dreame S10 Pro Ultra",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/dreame-l10s-pro-ultra-vs-s10-pro-ultra"
+      },
+      {
+        "id": "mova-p50-pro-ultra",
+        "global_name": "Mova P50 Pro Ultra",
+        "cn_name": "Mova P50 Pro Ultra/Dreame Sub-Brand Line (Mova P50 Pro Ultra)",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/mova-p50-pro-ultra-vs-dreame-l40-ultra"
+      }
+    ],
+    "fit_verdict": "Direct drop-in upgrade for single-roller Dreame X40 Ultra, L40 Ultra, L10s Pro Ultra, L20 Ultra, and Mova P50 Pro Ultra (L40 & Mova P50 include one in box; #1 upgrade for X40 & L10s owners with pets).",
+    "trap_warning": "DO NOT BUY FOR DREAME X50 ULTRA! The X50 Ultra uses the new twin-roller HyperStream\u2122 DuoBrush bay\u2014single-axle TriCut brushes physically cannot mount inside the X50 Ultra.",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "dreame-hyperstream-duobrush",
+    "brand": "Dreame",
+    "part_type": "main-brush",
+    "part_type_label": "Main Roller Brushes",
+    "name": "Dreame HyperStream Detangling DuoBrush Set (X50 Series)",
+    "oem_sku": "X50 HyperStream Dual-Roller Set",
+    "price_usd": 36,
+    "replace_cycle": "Every 8\u201312 months",
+    "compatible_model_count": 1,
+    "compatible_models": [
+      {
+        "id": "dreame-x50-ultra",
+        "global_name": "Dreame X50 Ultra",
+        "cn_name": "Dreame X50/X50 Pro",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/dreame-x50-ultra-chinese-version-region-lock"
+      }
+    ],
+    "fit_verdict": "Official cantilevered dual-roller replacement engineered exclusively for the Dreame X50 Ultra (handles hair up to 30 cm without internal cutting blades).",
+    "trap_warning": "Incompatible with older Dreame X40, L40, L20, or L10s single-roller brush bays. Conversely, never order older single-roller brushes for an X50 Ultra.",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "dreame-136mm-spinning-mops",
+    "brand": "Dreame",
+    "part_type": "mop-pad",
+    "part_type_label": "Mop Pads & Rollers",
+    "name": "Dreame/Mova 136mm MopExtend Microfiber Spinning Pads (6-Pack)",
+    "oem_sku": "RMP8/136mm Rotary Mop Cloths",
+    "price_usd": 18,
+    "replace_cycle": "Every 2\u20133 months",
+    "compatible_model_count": 5,
+    "compatible_models": [
+      {
+        "id": "dreame-x50-ultra",
+        "global_name": "Dreame X50 Ultra",
+        "cn_name": "Dreame X50/X50 Pro",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/dreame-x50-ultra-chinese-version-region-lock"
+      },
+      {
+        "id": "dreame-x40-ultra",
+        "global_name": "Dreame X40 Ultra",
+        "cn_name": "Dreame X40/S40",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/dreame-x40-ultra-vs-s40-reliability"
+      },
+      {
+        "id": "dreame-l40-ultra",
+        "global_name": "Dreame L40 Ultra",
+        "cn_name": "Dreame S30 Pro Ultra",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/dreame-l40-ultra-vs-s30-pro-ultra"
+      },
+      {
+        "id": "dreame-l10s-pro-ultra",
+        "global_name": "Dreame L10s Pro Ultra Heat",
+        "cn_name": "Dreame S10 Pro Ultra",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/dreame-l10s-pro-ultra-vs-s10-pro-ultra"
+      },
+      {
+        "id": "mova-p50-pro-ultra",
+        "global_name": "Mova P50 Pro Ultra",
+        "cn_name": "Mova P50 Pro Ultra/Dreame Sub-Brand Line (Mova P50 Pro Ultra)",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/mova-p50-pro-ultra-vs-dreame-l40-ultra"
+      }
+    ],
+    "fit_verdict": "100% shared 136mm Velcro diameter and center keyhole across Dreame X50 Ultra, X40 Ultra, L40 Ultra, L10s Pro Ultra, and Mova P50 Pro Ultra.",
+    "trap_warning": "Avoid oversized 145mm generic pads\u2014excess overhang rubs against the MopExtend swing arm and triggers washboard motor overload errors.",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "robot-lowfoam-floor-solution",
+    "brand": "Multi-Brand Safe",
+    "part_type": "solution",
+    "part_type_label": "Cleaning Solutions",
+    "name": "pH-Neutral Low-Foam Robot Vacuum Floor Solution (1L Concentrate) + Silver-Ion Block",
+    "oem_sku": "1:200 Neutral Polymer Formula (Heated-Dock Safe)",
+    "price_usd": 23,
+    "replace_cycle": "1L bottle lasts 4\u20136 months (1:200 auto-dosing)",
+    "compatible_model_count": 15,
+    "compatible_models": [
+      {
+        "id": "roborock-saros-10",
+        "global_name": "Roborock Saros 10",
+        "cn_name": "Roborock G30",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/roborock-saros-10-vs-g30"
+      },
+      {
+        "id": "roborock-saros-10r",
+        "global_name": "Roborock Saros 10R",
+        "cn_name": "Roborock G20S Ultra/G30S",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/roborock-saros-10r-vs-g20s-ultra"
+      },
+      {
+        "id": "roborock-qrevo-curv",
+        "global_name": "Roborock Qrevo Curv",
+        "cn_name": "Roborock P20 Pro",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/roborock-qrevo-curv-vs-p20-pro"
+      },
+      {
+        "id": "roborock-qrevo-edge",
+        "global_name": "Roborock Qrevo Edge",
+        "cn_name": "Roborock P20 Pro Standard Dock",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/roborock-qrevo-edge-vs-p20-pro"
+      },
+      {
+        "id": "roborock-qrevo-master",
+        "global_name": "Roborock Qrevo Master",
+        "cn_name": "Roborock P10S Pro",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/roborock-qrevo-master-vs-p10s-pro"
+      },
+      {
+        "id": "roborock-qrevo-pro",
+        "global_name": "Roborock Qrevo Pro",
+        "cn_name": "Roborock P10 Pro",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/roborock-qrevo-pro-vs-p10-pro"
+      },
+      {
+        "id": "roborock-s8-maxv-ultra",
+        "global_name": "Roborock S8 MaxV Ultra",
+        "cn_name": "Roborock G20S",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/roborock-s8-maxv-ultra-vs-g20s"
+      },
+      {
+        "id": "dreame-x50-ultra",
+        "global_name": "Dreame X50 Ultra",
+        "cn_name": "Dreame X50/X50 Pro",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/dreame-x50-ultra-chinese-version-region-lock"
+      },
+      {
+        "id": "dreame-x40-ultra",
+        "global_name": "Dreame X40 Ultra",
+        "cn_name": "Dreame X40/S40",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/dreame-x40-ultra-vs-s40-reliability"
+      },
+      {
+        "id": "dreame-l40-ultra",
+        "global_name": "Dreame L40 Ultra",
+        "cn_name": "Dreame S30 Pro Ultra",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/dreame-l40-ultra-vs-s30-pro-ultra"
+      },
+      {
+        "id": "dreame-l10s-pro-ultra",
+        "global_name": "Dreame L10s Pro Ultra Heat",
+        "cn_name": "Dreame S10 Pro Ultra",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/dreame-l10s-pro-ultra-vs-s10-pro-ultra"
+      },
+      {
+        "id": "mova-p50-pro-ultra",
+        "global_name": "Mova P50 Pro Ultra",
+        "cn_name": "Mova P50 Pro Ultra/Dreame Sub-Brand Line (Mova P50 Pro Ultra)",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/mova-p50-pro-ultra-vs-dreame-l40-ultra"
+      },
+      {
+        "id": "ecovacs-deebot-x8-pro-omni",
+        "global_name": "Ecovacs Deebot X8 Pro Omni",
+        "cn_name": "Ecovacs Deebot X8 Pro Plus",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/ecovacs-deebot-x8-pro-omni-roller-issues"
+      },
+      {
+        "id": "ecovacs-deebot-t50-pro-omni",
+        "global_name": "Ecovacs Deebot T50 Pro Omni",
+        "cn_name": "Ecovacs Deebot T50 Pro",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/ecovacs-deebot-t50-pro-omni-vs-t50-pro"
+      },
+      {
+        "id": "ecovacs-deebot-t30s-pro",
+        "global_name": "Ecovacs Deebot T30S Pro",
+        "cn_name": "Ecovacs Deebot T30 Pro",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/ecovacs-deebot-t30s-pro-vs-t30-pro"
+      }
+    ],
+    "fit_verdict": "Refillable auto-detergent reservoirs on Roborock Saros/Curv/Master/S8 MaxV, Dreame X50/X40/L40, Mova P50, and Ecovacs X8/T50 safely accept official Roborock/Dreame 1:200 neutral low-foam liquid.",
+    "trap_warning": "NEVER pour vinegar, Pine-Sol, Fabuloso, bleach, or essential oils into a 60\u00b0C\u201380\u00b0C hot-water dock! Acids/solvents crack polycarbonate tanks and clog peristaltic dosing pumps within 90 days. (Note: Narwal Freo Z/X uses a proprietary clip-in bottle\u2014refill only via syringe or buy Narwal cartridges).",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "narwal-freo-z-bag-mops",
+    "brand": "Narwal",
+    "part_type": "dust-bag",
+    "part_type_label": "Dust Bags",
+    "name": "Narwal Freo Z Ultra 2.5L Base Dust Bags & Reuleaux Triangular Mop Pads",
+    "oem_sku": "Freo Z Base Bag (Dock) + Triangular Mop Cloths",
+    "price_usd": 26,
+    "replace_cycle": "Dust bag every 8\u201312 weeks; mop pads every 3 months",
+    "compatible_model_count": 2,
+    "compatible_models": [
+      {
+        "id": "narwal-freo-z-ultra",
+        "global_name": "Narwal Freo Z Ultra",
+        "cn_name": "Narwal Xiaoyao 001",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/narwal-freo-z-ultra-vs-xiaoyao-001"
+      },
+      {
+        "id": "narwal-freo-x-ultra",
+        "global_name": "Narwal Freo X Ultra",
+        "cn_name": "Narwal J4",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/narwal-freo-x-ultra-vs-j4"
+      }
+    ],
+    "fit_verdict": "Reuleaux triangular spinning mop pads and Zero-Tangling conical floating main brush are 100% cross-compatible between Narwal Freo Z Ultra and Freo X Ultra.",
+    "trap_warning": "CRITICAL DUST BAG TRAP: Freo Z Ultra and Freo X Ultra dust bags are 0% COMPATIBLE! Freo Z Ultra uses a 2.5L bag inside the tall dock tower, while Freo X Ultra uses a 1L disposable cartridge inside the robot itself (its dock does not self-empty). TRACK-MOP TRAP: the newer Narwal Flow (CN: Xiaoyao 002) uses a rolling FlowWash track mop belt, so these triangular spinning pads do NOT fit the Flow, and Flow track belts do not fit Freo Z/X.",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "ecovacs-x8-ozmo-roller-kit",
+    "brand": "Ecovacs",
+    "part_type": "mop-pad",
+    "part_type_label": "Mop Pads & Rollers",
+    "name": "Ecovacs OZMO Roller Cylindrical Scrubbing Sleeve & Antibacterial Dust Bags",
+    "oem_sku": "X8 Pro Omni OZMO Roller + ZeroTangle 2.0 Kit",
+    "price_usd": 31,
+    "replace_cycle": "Roller sleeve every 3\u20134 months; dust bag every 60 days",
+    "compatible_model_count": 3,
+    "compatible_models": [
+      {
+        "id": "ecovacs-deebot-x8-pro-omni",
+        "global_name": "Ecovacs Deebot X8 Pro Omni",
+        "cn_name": "Ecovacs Deebot X8 Pro Plus",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/ecovacs-deebot-x8-pro-omni-roller-issues"
+      },
+      {
+        "id": "ecovacs-deebot-t50-pro-omni",
+        "global_name": "Ecovacs Deebot T50 Pro Omni",
+        "cn_name": "Ecovacs Deebot T50 Pro",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/ecovacs-deebot-t50-pro-omni-vs-t50-pro"
+      },
+      {
+        "id": "ecovacs-deebot-t30s-pro",
+        "global_name": "Ecovacs Deebot T30S Pro",
+        "cn_name": "Ecovacs Deebot T30 Pro",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/ecovacs-deebot-t30s-pro-vs-t30-pro"
+      }
+    ],
+    "fit_verdict": "X8 Pro Omni and T50 Pro Omni share compact Omni-station antibacterial dust bags, while T50 Pro and T30S Pro share standard Ecovacs dual circular spinning mop pads.",
+    "trap_warning": "MOP ARCHITECTURE TRAP: Deebot X8 Pro Omni uses a horizontal cylindrical OZMO Roller mop sleeve\u2014circular spinning pads from T50 Pro/T30S Pro/X2 Omni cannot attach to X8 Pro Omni!",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "bambu-p1s-x1c-complete-hotend",
+    "brand": "Bambu Lab",
+    "part_type": "hotend",
+    "part_type_label": "3D Hotends & Nozzles",
+    "name": "Bambu Lab Hardened Steel 0.4mm Complete Hotend Assembly (P1-Series vs X1-Series)",
+    "oem_sku": "FAH001 (X1 Series) vs FAH017 (P1S/P1P Series)",
+    "price_usd": 35,
+    "replace_cycle": "1,000\u20132,000 print hours (mandatory upgrade on P1S for CF/GF filaments)",
+    "compatible_model_count": 2,
+    "compatible_models": [
+      {
+        "id": "bambu-lab-p1s",
+        "global_name": "Bambu Lab P1S",
+        "cn_name": "Bambu Lab P1S",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/bambu-lab-p1s-china-version-lan-mode"
+      },
+      {
+        "id": "bambu-lab-x1c",
+        "global_name": "Bambu Lab X1-Carbon (X1C)",
+        "cn_name": "Bambu Lab X1-Carbon",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/bambu-lab-x1c-china-version-lan-mode"
+      }
+    ],
+    "fit_verdict": "Upgrading a P1S from stock stainless steel to a 0.4mm/0.6mm Hardened Steel Complete Hotend (+ hardened extruder gear) unlocks carbon-fiber & glow filaments identical to X1C.",
+    "trap_warning": "#1 BAMBU BUYING MISTAKE: X1C and P1S 'Complete Hotend Assemblies' are NOT plug-compatible! The bare metal nozzle is identical, but X1C uses tiny flat white board connectors whereas P1S/P1P uses thicker keyed black plugs. Always select the exact 'P1 Series' or 'X1 Series' plug option!",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "bambu-a1-quickswap-nozzle",
+    "brand": "Bambu Lab",
+    "part_type": "hotend",
+    "part_type_label": "3D Hotends & Nozzles",
+    "name": "Bambu Lab A1/A1 Mini Magnetic Quick-Swap Hotend (0.2/0.4/0.6mm Hardened)",
+    "oem_sku": "FAH020/A1 Series Wire-Free Clip-In Nozzle",
+    "price_usd": 14,
+    "replace_cycle": "30-second tool-free swap; 1,500+ hours lifespan",
+    "compatible_model_count": 2,
+    "compatible_models": [
+      {
+        "id": "bambu-lab-a1",
+        "global_name": "Bambu Lab A1",
+        "cn_name": "Bambu Lab A1",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/bambu-lab-a1-china-vs-global-lan-mode"
+      },
+      {
+        "id": "bambu-lab-a1-mini",
+        "global_name": "Bambu Lab A1 Mini",
+        "cn_name": "Bambu Lab A1 Mini",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/bambu-lab-a1-mini-china-vs-global-reliability"
+      }
+    ],
+    "fit_verdict": "100% interchangeable between full-size Bambu Lab A1 and compact A1 Mini\u2014zero wires, snaps into the magnetic stainless buckle in 10 seconds.",
+    "trap_warning": "0% compatible with X1C or P1S (wired screw-in toolheads), and NOT recommended for Bambu H2D (fitting an A1 nozzle into H2D breaks automatic nozzle recognition and high-flow dual-offset calibration).",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "bambu-h2d-highflow-hotend",
+    "brand": "Bambu Lab",
+    "part_type": "hotend",
+    "part_type_label": "3D Hotends & Nozzles",
+    "name": "Bambu Lab H2D High-Flow Dual-Extruder Quick-Swap Hotend",
+    "oem_sku": "H2D Series Auto-ID High-Flow Nozzle",
+    "price_usd": 29,
+    "replace_cycle": "1,500\u20132,500 print hours",
+    "compatible_model_count": 1,
+    "compatible_models": [
+      {
+        "id": "bambu-lab-h2d",
+        "global_name": "Bambu Lab H2D",
+        "cn_name": "Bambu Lab H2D",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/bambu-lab-h2d-china-version-region-lock"
+      }
+    ],
+    "fit_verdict": "Purpose-built for Bambu Lab H2D's dual-nozzle lifting toolhead with integrated nozzle-ID handshake and high volumetric flow geometry.",
+    "trap_warning": "Although the latch silhouette resembles A1 nozzles, DO NOT install cheaper A1 nozzles into an H2D\u2014firmware flow tables and Z-offset calibration require genuine H2D nozzles.",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "bambu-256mm-pei-plate",
+    "brand": "Bambu Lab",
+    "part_type": "build-plate",
+    "part_type_label": "3D Build Plates",
+    "name": "Bambu Lab 256\u00d7256mm Dual-Sided Textured/Smooth PEI Spring-Steel Build Plate",
+    "oem_sku": "FAP008/256\u00d7256 mm Magnetic PEI Sheet",
+    "price_usd": 32,
+    "replace_cycle": "12\u201318 months (wash with Dawn dish soap, never acetone!)",
+    "compatible_model_count": 3,
+    "compatible_models": [
+      {
+        "id": "bambu-lab-x1c",
+        "global_name": "Bambu Lab X1-Carbon (X1C)",
+        "cn_name": "Bambu Lab X1-Carbon",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/bambu-lab-x1c-china-version-lan-mode"
+      },
+      {
+        "id": "bambu-lab-p1s",
+        "global_name": "Bambu Lab P1S",
+        "cn_name": "Bambu Lab P1S",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/bambu-lab-p1s-china-version-lan-mode"
+      },
+      {
+        "id": "bambu-lab-a1",
+        "global_name": "Bambu Lab A1",
+        "cn_name": "Bambu Lab A1",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/bambu-lab-a1-china-vs-global-lan-mode"
+      }
+    ],
+    "fit_verdict": "100% physically interchangeable across X1C, P1S, P1P, and full-size A1\u2014all share the exact 256\u00d7256 mm magnetic bed footprint! (On X1C, aftermarket plates work seamlessly by tapping ignore or disabling plate-QR check).",
+    "trap_warning": "WILL NOT FIT A1 Mini (requires 180\u00d7180 mm plate) and WILL NOT FIT H2D (requires large-format ~350\u00d7320 mm H2D plate) or Creality K2 Plus (350\u00d7350 mm)/K1 Max (300\u00d7300 mm).",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "aiper-3um-micromesh-filter",
+    "brand": "Aiper",
+    "part_type": "pool-filter",
+    "part_type_label": "Pool Ultra-Fine Filters",
+    "name": "Aiper 3\u00b5m MicroMesh Ultra-Fine Silt & Algae Filter Insert",
+    "oem_sku": "AIPJ029 (S1/N1 3.5L) vs S1 Pro (5L Basket Variant)",
+    "price_usd": 45,
+    "replace_cycle": "Rinse after every cycle; replace every 1\u20132 pool seasons",
+    "compatible_model_count": 3,
+    "compatible_models": [
+      {
+        "id": "aiper-scuba-s1",
+        "global_name": "Aiper Scuba S1",
+        "cn_name": "Aiper Scuba S1",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/aiper-scuba-s1-issues-reliability"
+      },
+      {
+        "id": "aiper-scuba-n1",
+        "global_name": "Aiper Scuba N1/Seagull Pro",
+        "cn_name": "Aiper Scuba N1/Seagull Pro",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/aiper-scuba-n1-seagull-pro-issues-reliability"
+      },
+      {
+        "id": "aiper-scuba-s1-pro",
+        "global_name": "Aiper Scuba S1 Pro",
+        "cn_name": "Aiper Scuba S1 Pro",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/aiper-scuba-s1-pro-issues-reliability"
+      }
+    ],
+    "fit_verdict": "Mandatory upgrade if your pool has fine desert dust, pollen, or dead algae clouds that blow straight through the stock 180\u00b5m primary basket.",
+    "trap_warning": "SIZE MISMATCH TRAP: Standard Scuba S1/Scuba N1 uses a 3.5L basket whereas Scuba S1 Pro uses a larger 5L basket! An S1 MicroMesh filter WILL NOT FIT inside a Scuba S1 Pro\u2014double-check 'S1' vs 'S1 Pro' on the listing before checkout!",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "mammotion-titanium-mower-blades",
+    "brand": "Mammotion/Universal",
+    "part_type": "mower-blade",
+    "part_type_label": "Robotic Mower Blades",
+    "name": "Slotted Titanium-Coated 0.75mm Endurance Mower Blades + M4 Coated Screws (36-Pack)",
+    "oem_sku": "LUBA 2/LUBA 1/YUKA & Husqvarna Endurance Slotted Spec",
+    "price_usd": 24,
+    "replace_cycle": "Flip or swap every 4\u20136 weeks (40\u201360 mowing hours)",
+    "compatible_model_count": 3,
+    "compatible_models": [
+      {
+        "id": "mammotion-luba-2-awd",
+        "global_name": "Mammotion LUBA 2 AWD (3000/5000/10000)",
+        "cn_name": "Mammotion LUBA 2 AWD",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/mammotion-luba-2-awd-rtk-signal-issues"
+      },
+      {
+        "id": "mammotion-luba-mini-2-awd",
+        "global_name": "Mammotion LUBA mini 2 AWD (1000/1500)",
+        "cn_name": "\u2014",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/mammotion-luba-mini-2-awd-netrtk-reliability"
+      },
+      {
+        "id": "mammotion-yuka",
+        "global_name": "Mammotion YUKA (1500/2000 + Sweeper Kit)",
+        "cn_name": "Mammotion YUKA",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/mammotion-yuka-sweeper-mower-reliability"
+      }
+    ],
+    "fit_verdict": "100% compatible across Mammotion LUBA 2 AWD, LUBA 1, and YUKA cutting discs\u2014AND compatible with heavy-duty 0.75mm\u20130.9mm slotted Husqvarna Automower/EMBerg Endurance blades (saving ~50% vs OEM while pivoting cleaner through wet grass!).",
+    "trap_warning": "DO NOT buy ultra-cheap <0.5mm paper-thin blades (centrifugal flex causes ragged grass tips and snapping hazards) and NEVER reuse stripped grass-packed screws\u2014remove the 3 disc bolts indoors and apply a drop of blue threadlocker to fresh M4 screws.",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "creality-unicorn-nozzle-trap",
+    "brand": "Creality",
+    "part_type": "hotend",
+    "part_type_label": "3D Hotends & Nozzles",
+    "name": "Creality 'Unicorn' Tri-Metal Quick-Swap Nozzle Kit (K2 Plus vs K1 Max/K1C)",
+    "oem_sku": "Unicorn Gen-2 (K2 Plus/Hi) vs Unicorn Gen-1 (K1C/K1 Max 2024)",
+    "price_usd": 25,
+    "replace_cycle": "1,000\u20131,800 print hours",
+    "compatible_model_count": 2,
+    "compatible_models": [
+      {
+        "id": "creality-k2-plus",
+        "global_name": "Creality K2 Plus Combo",
+        "cn_name": "Creality K2 Plus",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/creality-k2-plus-common-issues-reliability"
+      },
+      {
+        "id": "creality-k1-max",
+        "global_name": "Creality K1 Max",
+        "cn_name": "Creality K1 Max",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/creality-k1-max-china-vs-global-reliability"
+      }
+    ],
+    "fit_verdict": "Copper-alloy + titanium heatbreak + hardened-steel tip integrated nozzle eliminates PTFE tube scorching for high-speed ABS, ASA, and PA-CF printing.",
+    "trap_warning": "SEVERE BLOB-LEAK TRAP: Creality K2 Plus 'Unicorn 2' nozzles have a LONGER titanium heatbreak throat than K1C/K1 Max 'Unicorn 1' nozzles! Threading a shorter K1 Unicorn nozzle into a K2 Plus leaves an internal gap that causes catastrophic molten plastic leaks!",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "beatbot-clarifying-basket-kit",
+    "brand": "Beatbot",
+    "part_type": "pool-filter",
+    "part_type_label": "Pool Ultra-Fine Filters",
+    "name": "Beatbot Natural Chitosan Clarifying Agent Cartridge (300mL) & Dual-Layer Filter Basket",
+    "oem_sku": "AquaSense Pro/AquaSense 2 Pro Dispenser Cartridge",
+    "price_usd": 39,
+    "replace_cycle": "1 cartridge lasts ~1 month (4\u20136 weekly doses)",
+    "compatible_model_count": 4,
+    "compatible_models": [
+      {
+        "id": "beatbot-aquasense-2-pro",
+        "global_name": "Beatbot AquaSense 2 Pro",
+        "cn_name": "Beatbot AquaSense 2 Pro",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/beatbot-aquasense-2-pro-issues-reliability"
+      },
+      {
+        "id": "beatbot-aquasense-pro",
+        "global_name": "Beatbot AquaSense Pro",
+        "cn_name": "Beatbot AquaSense Pro",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/beatbot-aquasense-pro-issues-reliability"
+      },
+      {
+        "id": "beatbot-aquasense-2",
+        "global_name": "Beatbot AquaSense 2",
+        "cn_name": "Beatbot AquaSense 2",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/beatbot-aquasense-2-issues-reliability"
+      },
+      {
+        "id": "beatbot-aquasense",
+        "global_name": "Beatbot AquaSense",
+        "cn_name": "Beatbot AquaSense",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/beatbot-aquasense-issues-reliability"
+      }
+    ],
+    "fit_verdict": "300mL Clarifying Agent cartridges snap directly into both AquaSense Pro and AquaSense 2 Pro automatic dosing slots to bind micro-silt for your main sand/DE pool filter.",
+    "trap_warning": "DISPENSER SLOT TRAP: Standard non-Pro Beatbot AquaSense and AquaSense 2 models DO NOT have the internal clarifying-agent dosing slot\u2014only buy replacement dual-layer 150\u00b5m filter baskets for non-Pro units!",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "segway-navimow-blade-kit",
+    "brand": "Segway Navimow",
+    "part_type": "mower-blade",
+    "part_type_label": "Robotic Mower Blades",
+    "name": "Segway Navimow Stainless Replacement Blade & Matched Balance Screw Kit",
+    "oem_sku": "Navimow i-Series/H-Series (12-Pack) vs X3-Series (6-Blade Disc)",
+    "price_usd": 22,
+    "replace_cycle": "Every 4\u20138 weeks (always replace blade + screw together)",
+    "compatible_model_count": 2,
+    "compatible_models": [
+      {
+        "id": "segway-navimow-i105n",
+        "global_name": "Segway Navimow i105N/i110N",
+        "cn_name": "Segway Navimow i105N",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/segway-navimow-i105n-long-term-issues"
+      },
+      {
+        "id": "segway-navimow-x3",
+        "global_name": "Segway Navimow X3 Series (X315/X330/X350)",
+        "cn_name": "Segway Navimow X3",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/segway-navimow-x3-reliability-rtk"
+      }
+    ],
+    "fit_verdict": "Navimow i105N/i110N shares standard 3-blade pivoting razor packs with H-Series mowers, delivering whisper-quiet <58 dB mulching.",
+    "trap_warning": "SPINDLE VIBRATION TRAP: Navimow X3 uses a wider commercial 6-blade high-torque disc, and mixing old worn screws with fresh blades unbalances the high-RPM mowing motor\u2014always install the matched washer-screws included in the kit!",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "narwal-flow-track-mop-kit",
+    "brand": "Narwal",
+    "part_type": "mop-pad",
+    "part_type_label": "Mop Pads & Rollers",
+    "name": "Narwal Flow Official FlowWash Rolling Track Mop & Maintenance Kit",
+    "oem_sku": "Flow Series Track Mop Belt/Advanced Kit for Flow",
+    "price_usd": 49,
+    "replace_cycle": "Track mop belt every 3\u20135 months; rinse belt & scraper weekly",
+    "compatible_model_count": 1,
+    "compatible_models": [
+      {
+        "id": "narwal-flow",
+        "global_name": "Narwal Flow",
+        "cn_name": "Narwal Xiaoyao 002/002 Max",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/narwal-flow-vs-xiaoyao-002-track-mop"
+      }
+    ],
+    "fit_verdict": "Genuine continuous rolling track-mop belt + zero-tangle side brushes and filters engineered exclusively for the Narwal Flow (CN: Xiaoyao 002) 12N heated live-water scrubbing module.",
+    "trap_warning": "0% COMPATIBLE WITH FREO Z ULTRA/FREO X ULTRA! Older Narwal Freo Z/X robots use dual Reuleaux triangular spinning mop discs\u2014triangular Freo pads physically cannot mount onto Flow's track roller, and Flow track belts do not fit Freo models!",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "bambu-h2d-350x320-pei-plate",
+    "brand": "Bambu Lab",
+    "part_type": "build-plate",
+    "part_type_label": "3D Build Plates",
+    "name": "Bambu Lab H2D 350\u00d7320mm Large-Format Textured PEI Build Plate & Hardened Nozzle Spec",
+    "oem_sku": "H2D 350\u00d7320 mm Magnetic PEI Sheet (Auto-QR Dual-Nozzle Bed)",
+    "price_usd": 59,
+    "replace_cycle": "12\u201318 months (clean with warm dish soap & water; never acetone!)",
+    "compatible_model_count": 1,
+    "compatible_models": [
+      {
+        "id": "bambu-lab-h2d",
+        "global_name": "Bambu Lab H2D",
+        "cn_name": "Bambu Lab H2D",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/bambu-lab-h2d-china-version-region-lock"
+      }
+    ],
+    "fit_verdict": "Official large-format 350\u00d7320 mm dual-sided Textured PEI spring-steel sheet built specifically for the Bambu Lab H2D dual-extruder heated bed with factory calibration QR codes.",
+    "trap_warning": "PLATE & HOTEND DOUBLE TRAP: Standard 256\u00d7256 mm X1C/P1S/A1 PEI plates are 94 mm too narrow for the H2D bed and miss the rear alignment pins\u2014and never install wired X1C/P1S hotends or cheaper A1 nozzles into H2D's Auto-ID dual toolhead!",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "mammotion-luba-mini-2-edge-blade-kit",
+    "brand": "Mammotion",
+    "part_type": "mower-blade",
+    "part_type_label": "Robotic Mower Blades",
+    "name": "Mammotion OEM Titanium Endurance Blade Pack (LUBA 2 & LUBA mini 2 Main/5.5cm Edge Disc)",
+    "oem_sku": "Mammotion Endurance Titanium Blade Kit (24/36 Blades + Washers & M4 Screws)",
+    "price_usd": 29,
+    "replace_cycle": "Every 4\u20136 weeks in peak lawn season (always swap fresh M4 screws)",
+    "compatible_model_count": 4,
+    "compatible_models": [
+      {
+        "id": "mammotion-luba-mini-2-awd",
+        "global_name": "Mammotion LUBA mini 2 AWD (1000/1500)",
+        "cn_name": "\u2014",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/mammotion-luba-mini-2-awd-netrtk-reliability"
+      },
+      {
+        "id": "mammotion-luba-2-awd",
+        "global_name": "Mammotion LUBA 2 AWD (3000/5000/10000)",
+        "cn_name": "Mammotion LUBA 2 AWD",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/mammotion-luba-2-awd-rtk-signal-issues"
+      },
+      {
+        "id": "mammotion-yuka",
+        "global_name": "Mammotion YUKA (1500/2000 + Sweeper Kit)",
+        "cn_name": "Mammotion YUKA",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/mammotion-yuka-sweeper-mower-reliability"
+      },
+      {
+        "id": "hookii-neomow-x-pro",
+        "global_name": "HOOKII Neomow X/Neomow X Pro (3D LiDAR SLAM + Vision \u00b7 Up to 4,000\u20136,000 m\u00b2 \u00b7 Front-Wheel Drive)",
+        "cn_name": "HOOKII Neomow X/X Pro",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/hookii-neomow-x-pro-3d-lidar-slam-robot-mower-review"
+      }
+    ],
+    "fit_verdict": "Individual titanium-coated stainless pivoting razor blades share standard M4 mounting hardware across LUBA mini 2 AWD, LUBA 2 AWD, and YUKA\u2014while HOOKII Neomow X/X Pro owners can grab genuine 5-blade disc packs directly via HOOKII's official store link below.",
+    "trap_warning": "BLADE vs. CUTTING DISC TRAP: Never mix plastic Cutting Discs across brands or sizes! LUBA mini 2 uses a compact main disc + 5.5 cm edge disc, full-size LUBA 2 uses twin 400 mm discs, and HOOKII Neomow X uses a single 280 mm 5-blade floating electric disc.",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "ecoflow-xt60i-12awg-solar-cable",
+    "brand": "EcoFlow",
+    "part_type": "power-cable",
+    "part_type_label": "Solar & XT60i Cables",
+    "name": "EcoFlow MC4-to-XT60i Intelligent Solar Charging Cable (12AWG \u00b7 Full 15A Unlock)",
+    "oem_sku": "EcoFlow 3-Pin XT60i Sense Solar Cable (2.5m/3.5m 12AWG Copper)",
+    "price_usd": 29,
+    "replace_cycle": "Inspect MC4 weatherproof O-rings annually; permanent accessory",
+    "compatible_model_count": 5,
+    "compatible_models": [
+      {
+        "id": "ecoflow-delta-3-plus",
+        "global_name": "EcoFlow DELTA 3 Plus",
+        "cn_name": "EcoFlow 3 Plus",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/ecoflow-delta-3-plus-bms-calibration-voltage"
+      },
+      {
+        "id": "ecoflow-delta-pro-3",
+        "global_name": "EcoFlow DELTA Pro 3",
+        "cn_name": "EcoFlow Pro 3",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/ecoflow-delta-pro-3-voltage-bms-reliability"
+      },
+      {
+        "id": "ecoflow-river-3",
+        "global_name": "EcoFlow RIVER 3/RIVER 3 Plus",
+        "cn_name": "EcoFlow 3",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/ecoflow-river-3-voltage-bms-reliability"
+      },
+      {
+        "id": "allpowers-r2500",
+        "global_name": "ALLPOWERS R2500 (2,016Wh LiFePO4 \u00b7 2,500W AC \u00b7 Native 12V/30A RV High-Amp Port & 15ms UPS)",
+        "cn_name": "ALLPOWERS R2500",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/allpowers-r2500-2016wh-12v-30a-rv-power-station-review"
+      },
+      {
+        "id": "dabbsson-dbs2300-plus",
+        "global_name": "Dabbsson DBS2300 Plus (2,330Wh EV Semi-Solid-State LiFePO4 \u00b7 2,200W AC \u00b7 Expandable to 16.66 kWh)",
+        "cn_name": "Dabbsson DBS2300 Plus",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/dabbsson-dbs2300-plus-semi-solid-state-power-station-review"
+      }
+    ],
+    "fit_verdict": "Mandatory cable to unlock full 15A high-speed MPPT solar charging on EcoFlow DELTA 3 Plus (up to 2\u00d7500W = 1,000W), DELTA Pro 3 (LV port), and RIVER 3\u2014the 3rd center sense pin ('i' pin) bridges negative ground to signal unrestricted solar input, while backward-compatible 12AWG copper also feeds XT60 solar inputs on ALLPOWERS R2500 (1,000W MPPT) & Dabbsson DBS2300 Plus.",
+    "trap_warning": "THE INFAMOUS 8A CAR-MODE THROTTLE TRAP: Plugging a standard 2-pin XT60 solar adapter into an EcoFlow station tricks the BMS into assuming a 12V car cigarette socket and HARD-CAPS your 400W+ solar array at 8A (~96\u2013240W)! Always verify true 3-pin XT60i.",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "insta360-x5-replacement-lens-kit",
+    "brand": "Insta360",
+    "part_type": "camera-drone",
+    "part_type_label": "Drone Props & Action Lenses",
+    "name": "Insta360 X5 Official User-Replaceable Optical Lens Kit (DIY Glass Module + Toolset)",
+    "oem_sku": "Insta360 X5 Replacement Lens Kit (Optical Glass + Twist Grip, Blower & Gloves)",
+    "price_usd": 45,
+    "replace_cycle": "On-demand crash recovery (keep 1 spare kit in camera bag for trips)",
+    "compatible_model_count": 1,
+    "compatible_models": [
+      {
+        "id": "insta360-x5",
+        "global_name": "Insta360 X5",
+        "cn_name": "Insta360 X5",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/insta360-x5-china-vs-global-warranty-giteki"
+      }
+    ],
+    "fit_verdict": "Factory optical fisheye glass lens + precision removal grip tool lets X5 owners replace a rock-chipped or scratched outer lens at home in 3 minutes for ~$45 instead of a $160+ mail-in factory repair.",
+    "trap_warning": "0% COMPATIBLE WITH INSTA360 X4 + <60% HUMIDITY RULE: Insta360 X4 lenses are permanently factory-bonded (X4 only accepts external clip-on Lens Guards\u2014never twist an X4 lens!). On X5, always swap lenses indoors in a dust-free room below 60% humidity to prevent internal fogging.",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "dji-mavic-4-pro-props-nd-kit",
+    "brand": "DJI",
+    "part_type": "camera-drone",
+    "part_type_label": "Drone Props & Action Lenses",
+    "name": "DJI Mavic 4 Pro Low-Noise Propellers & Triple-Camera ND8/16/32/64 Filter System",
+    "oem_sku": "Mavic 4 Pro Prop Pairs (~$22) & ND Set (CP.MA.00000931.01)",
+    "price_usd": 49,
+    "replace_cycle": "Inspect props before every flight; replace after 150\u2013200 flights or any nick",
+    "compatible_model_count": 1,
+    "compatible_models": [
+      {
+        "id": "dji-mavic-4-pro",
+        "global_name": "DJI Mavic 4 Pro",
+        "cn_name": "DJI Mavic 4 Pro",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/dji-mavic-4-pro-china-vs-global-c2-care-refresh"
+      }
+    ],
+    "fit_verdict": "Aerodynamically matched Mavic 4 Pro low-noise quick-release blades and featherweight triple-lens ND filters balanced specifically for the 100MP 4/3 Hasselblad + 70mm + 168mm 360\u00b0 Infinity Gimbal.",
+    "trap_warning": "0% COMPATIBLE WITH MAVIC 3 PRO OR AIR 3S! Mavic 4 Pro uses a redesigned motor hub lock, wider blade chord, and asymmetrical triple-camera bezel\u2014Mavic 3 Pro/Air 3S props and ND filters physically will NOT mount, and heavy off-brand filters cause 360\u00b0 gimbal overload faults!",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "reolink-solar-panel-2-endurance-sd",
+    "brand": "Reolink/Samsung PRO Endurance",
+    "part_type": "security-storage",
+    "part_type_label": "Camera Solar & Endurance SD",
+    "name": "Reolink Solar Panel 2 (6W USB-C) & 256GB High-Endurance Surveillance microSD Bundle",
+    "oem_sku": "Reolink 6W USB-C Panel + Samsung PRO Endurance/SanDisk MAX Endurance 256GB",
+    "price_usd": 54,
+    "replace_cycle": "High-Endurance microSD rated up to 140,000 hrs continuous 4K/2K loop",
+    "compatible_model_count": 6,
+    "compatible_models": [
+      {
+        "id": "reolink-altas-pt-ultra",
+        "global_name": "Reolink Altas PT Ultra",
+        "cn_name": "Reolink Altas PT Ultra",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/reolink-altas-pt-ultra-winter-charging-reliability"
+      },
+      {
+        "id": "reolink-argus-4-pro",
+        "global_name": "Reolink Argus 4 Pro",
+        "cn_name": "Reolink Argus 4 Pro",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/reolink-argus-4-pro-180-colorx-reliability"
+      },
+      {
+        "id": "reolink-trackmix-poe",
+        "global_name": "Reolink TrackMix PoE",
+        "cn_name": "Reolink TrackMix PoE",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/reolink-trackmix-poe-dual-lens-tracking-reliability"
+      },
+      {
+        "id": "tp-link-tapo-c425-kit",
+        "global_name": "TP-Link Tapo C425 Solar Kit",
+        "cn_name": "TP-Link Tapo C425",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/tp-link-tapo-c425-solar-kit-region-reliability"
+      },
+      {
+        "id": "tp-link-tapo-c520ws",
+        "global_name": "TP-Link Tapo C520WS",
+        "cn_name": "TP-Link Tapo C520WS",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/tp-link-tapo-c520ws-wired-247-no-subscription"
+      },
+      {
+        "id": "aqara-camera-hub-g5-pro",
+        "global_name": "Aqara Camera Hub G5 Pro (PoE/Wi-Fi)",
+        "cn_name": "Aqara G5 Pro",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/aqara-camera-hub-g5-pro-region-lock-hksv"
+      }
+    ],
+    "fit_verdict": "Reolink Solar Panel 2 (6W weatherproof USB-C) keeps Altas PT Ultra and Argus 4 Pro topped up year-round above 0\u00b0C, while 256GB High-Endurance microSD cards provide $0/month local loop recording across all microSD-slot Reolink, Tapo, and Aqara cameras.",
+    "trap_warning": "CHEAP TLC SD CARD DEATH TRAP: Standard bargain consumer microSD cards (meant for phones/Nintendo Switch) burn out their NAND write cells and silently corrupt footage within 3\u20136 months of 24/7 or pre-recording camera loops! Always buy 'PRO Endurance' or 'MAX Endurance' cards (and note Solar Panel 2 uses USB-C, requiring an adapter for legacy micro-USB Argus 3 models).",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "abus-skg3-emergency-euro-cylinder",
+    "brand": "ABUS/Yale/M&C",
+    "part_type": "smart-lock-bom",
+    "part_type_label": "smart-lock-bom",
+    "name": "Double-Clutch Emergency Euro Profile Cylinder (Not- und Gefahrenfunktion \u00b7 SKG***/TS007 3-Star)",
+    "oem_sku": "EN 1303 A/B Modular 30/30 to 45/50 mm (ABUS/M&C/Yale Linus Adjustable Cylinder)",
+    "price_usd": 49,
+    "replace_cycle": "Permanent hardened anti-snap upgrade (lubricate annually with PTFE dry spray, never WD-40 oil)",
+    "compatible_model_count": 5,
+    "compatible_models": [
+      {
+        "id": "aqara-smart-lock-u200",
+        "global_name": "Aqara Smart Lock U200 (Kit w/NFC Fingerprint Keypad)",
+        "cn_name": "Aqara U200",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/aqara-smart-lock-u200-euro-cylinder-matter-home-key"
+      },
+      {
+        "id": "nuki-smart-lock-pro-4th-gen",
+        "global_name": "Nuki Smart Lock Pro (4th Gen)",
+        "cn_name": "Nuki Smart Lock Pro",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/nuki-smart-lock-pro-4th-gen-euro-cylinder-emergency-function"
+      },
+      {
+        "id": "yale-linus-smart-lock-l2",
+        "global_name": "Yale Linus Smart Lock L2",
+        "cn_name": "Yale Linus L2",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/yale-linus-smart-lock-l2-euro-scandinavian-cylinder"
+      },
+      {
+        "id": "switchbot-lock-ultra",
+        "global_name": "SwitchBot Lock Ultra",
+        "cn_name": "SwitchBot Lock Ultra",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/switchbot-lock-ultra-retrofit-mortise-miwa-euro-cylinder"
+      },
+      {
+        "id": "switchbot-lock-pro",
+        "global_name": "SwitchBot Lock Pro",
+        "cn_name": "SwitchBot Lock Pro",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/switchbot-lock-pro-retrofit-euro-cylinder-miwa-review"
+      }
+    ],
+    "fit_verdict": "Mandatory companion for European & UK retrofit smart locks (Aqara U200, Nuki Pro 4th Gen, Yale Linus L2, SwitchBot Lock Ultra/Pro): double-clutch emergency priority lets your outside physical key unlock the door even while an inner key is permanently inserted inside the motor, while \u22653 mm inner overhang ensures rock-solid clamp grip.",
+    "trap_warning": "PERMANENT HOUSE LOCKOUT & INSURANCE TRAP: Mounting a key-turning retrofit motor onto a legacy single-clutch Euro cylinder BLOCKS your outside backup key\u2014if the motor battery dies or gears jam, only an expensive locksmith drill-out gets you inside! Also verify exact Outside A/Inside B mm from the center M5 fixing screw (flush \u22643 mm outside to prevent burglary snapping; SKG*** in NL/DE, TS007 3-Star in UK).",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "switchbot-keypad-vision-hub-matter-kit",
+    "brand": "SwitchBot",
+    "part_type": "smart-lock-bom",
+    "part_type_label": "smart-lock-bom",
+    "name": "SwitchBot Keypad Touch/Keypad Vision & Hub Mini (Matter Enabled) Complete Lock BOM",
+    "oem_sku": "SwitchBot Hub Mini Matter + IP65 Fingerprint/NFC/3D-Face Keypad",
+    "price_usd": 79,
+    "replace_cycle": "CR123A keypad battery lasts 1\u20132 years; Hub Mini Matter is USB-C continuous powered",
+    "compatible_model_count": 2,
+    "compatible_models": [
+      {
+        "id": "switchbot-lock-ultra",
+        "global_name": "SwitchBot Lock Ultra",
+        "cn_name": "SwitchBot Lock Ultra",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/switchbot-lock-ultra-retrofit-mortise-miwa-euro-cylinder"
+      },
+      {
+        "id": "switchbot-lock-pro",
+        "global_name": "SwitchBot Lock Pro",
+        "cn_name": "SwitchBot Lock Pro",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/switchbot-lock-pro-retrofit-euro-cylinder-miwa-review"
+      }
+    ],
+    "fit_verdict": "Completes the 3-piece zero-return setup for SwitchBot Lock Ultra and Lock Pro: Hub Mini (Matter Enabled) bridges Bluetooth to Wi-Fi, Apple Home, Home Assistant, and Alexa, while Keypad Touch (fingerprint/PIN) or Keypad Vision (3D facial unlock + Apple Home Key NFC) adds phone-free exterior access.",
+    "trap_warning": "BARE-LOCK BLUETOOTH SURPRISE TRAP: Neither SwitchBot Lock Ultra nor Lock Pro has built-in Wi-Fi or native Thread inside the lock body! Buying the bare lock alone gives local Bluetooth proximity only\u2014you MUST add Hub Mini (Matter Enabled) or Hub 2 for remote control and Matter, and older non-Matter original Hub Mini units do NOT support Matter!",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "aqara-hub-m3-thread-border-router",
+    "brand": "Aqara",
+    "part_type": "smart-lock-bom",
+    "part_type_label": "smart-lock-bom",
+    "name": "Aqara Hub M3 (Local Matter Controller, Thread Border Router & Zigbee 3.0 Bridge)",
+    "oem_sku": "HM-G01E/Global PoE & USB-C Dual-Band Matter Hub",
+    "price_usd": 129,
+    "replace_cycle": "Permanent local LAN Matter/Thread/Zigbee hub (5V/2A USB-C or IEEE 802.3af PoE)",
+    "compatible_model_count": 4,
+    "compatible_models": [
+      {
+        "id": "aqara-smart-lock-u200",
+        "global_name": "Aqara Smart Lock U200 (Kit w/NFC Fingerprint Keypad)",
+        "cn_name": "Aqara U200",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/aqara-smart-lock-u200-euro-cylinder-matter-home-key"
+      },
+      {
+        "id": "aqara-smart-lock-u300",
+        "global_name": "Aqara Smart Lock U300 (Matter-over-Thread Lever Lock)",
+        "cn_name": "Aqara U300",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/aqara-smart-lock-u300-lever-matter-thread-home-key"
+      },
+      {
+        "id": "aqara-smart-lock-u100",
+        "global_name": "Aqara Smart Lock U100 (Deadbolt)",
+        "cn_name": "Aqara Smart Lock U100",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/aqara-smart-lock-u100-zigbee-home-key-region-lock"
+      },
+      {
+        "id": "aqara-camera-hub-g5-pro",
+        "global_name": "Aqara Camera Hub G5 Pro (PoE/Wi-Fi)",
+        "cn_name": "Aqara G5 Pro",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/aqara-camera-hub-g5-pro-region-lock-hksv"
+      }
+    ],
+    "fit_verdict": "Provides both a high-gain Thread Border Router for Matter-over-Thread locks (Aqara U200 & U300) AND a Zigbee 3.0 Matter bridge for the Aqara U100 deadbolt\u2014with PoE Ethernet stability and full per-user remote PIN/fingerprint audit logs.",
+    "trap_warning": "THREAD VS. ZIGBEE & CN SERVER DOUBLE TRAP: 1) An Apple HomePod mini acts as a Thread Border Router for U300/U200, but CANNOT bridge Zigbee 3.0 for the Aqara U100 (U100 requires an Aqara Zigbee hub)! 2) NEVER import a Mainland China version Aqara Hub M3\u2014CN hubs lock strictly to Mainland China servers and refuse to pair Global U100/G5 devices!",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "sandisk-max-endurance-256gb-dashcam-card",
+    "brand": "SanDisk/WD Purple",
+    "part_type": "dashcam-bom",
+    "part_type_label": "dashcam-bom",
+    "name": "SanDisk MAX Endurance/WD Purple 256GB U3 V30 High-Temp (-25\u00b0C to 85\u00b0C) 4K Dashcam microSD",
+    "oem_sku": "SDSQQVR-256G-GN6IA (120,000 Hrs \u00b7 85\u00b0C Rated \u00b7 15-Yr Warranty)",
+    "price_usd": 42,
+    "replace_cycle": "Format in-camera every 60 days; rated up to 120,000 hrs continuous 4K loop",
+    "compatible_model_count": 9,
+    "compatible_models": [
+      {
+        "id": "viofo-a329",
+        "global_name": "VIOFO A329 (4K 60fps STARVIS 2 + External SSD 2CH)",
+        "cn_name": "VIOFO A329",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/viofo-a329-4k-60fps-ssd-hardwire-reliability"
+      },
+      {
+        "id": "viofo-a229-pro",
+        "global_name": "VIOFO A229 Pro (4K + 2K + IR Cabin 2CH/3CH STARVIS 2)",
+        "cn_name": "VIOFO A229 Pro",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/viofo-a229-pro-3ch-starvis-2-parking-mode-review"
+      },
+      {
+        "id": "vantrue-n4-pro",
+        "global_name": "Vantrue N4 Pro (3-Channel 4K STARVIS 2 + IR Cabin + Rear)",
+        "cn_name": "Vantrue N4 Pro",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/vantrue-n4-pro-3ch-4k-starvis-2-vp05-hardwire"
+      },
+      {
+        "id": "vantrue-n5",
+        "global_name": "Vantrue N5 (4-Channel 360\u00b0 Front/Rear + Dual IR Cabin Smash-Guard)",
+        "cn_name": "Vantrue N5",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/vantrue-n5-4-channel-360-cabin-dashcam-reliability"
+      },
+      {
+        "id": "70mai-4k-omni-x800",
+        "global_name": "70mai 4K Omni (X800 \u00b7 360\u00b0 AI Gimbal STARVIS 2 Dual)",
+        "cn_name": "70 4K X800",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/70mai-4k-omni-x800-china-vs-global-error-10042"
+      },
+      {
+        "id": "70mai-dash-cam-4k-a810",
+        "global_name": "70mai Dash Cam 4K A810 (Sony STARVIS 2 Dual HDR)",
+        "cn_name": "70 A810",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/70mai-4k-a810-china-region-lock-error-10042-battery"
+      },
+      {
+        "id": "ddpai-z60-4k",
+        "global_name": "DDPAI Z60 (4K STARVIS 2 + 32GB eMMC Failover + \u03c0Link 3CH)",
+        "cn_name": "Z60/Z60 Pro",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/ddpai-z60-4k-starvis-2-emmc-china-vs-global-lock"
+      },
+      {
+        "id": "ddpai-n5-dual",
+        "global_name": "DDPAI N5 Dual (4K + AI Millimeter-Wave Radar Low-Drain Kit)",
+        "cn_name": "N5 Dual",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/ddpai-n5-dual-4k-radar-parking-mode-ev-battery-drain"
+      },
+      {
+        "id": "blackvue-dr970x-2ch-plus",
+        "global_name": "BlackVue DR970X-2CH Plus (4K STARVIS 2 Stealth Cloud/LTE)",
+        "cn_name": "BlackVue DR970X-2CH Plus",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/blackvue-dr970x-2ch-plus-cloud-lte-parking-review"
+      }
+    ],
+    "fit_verdict": "Mandatory U3/V30 high-temp endurance storage across all 4K 60fps and multi-channel STARVIS 2 dashcams (VIOFO A329/A229 Pro, Vantrue N4 Pro/N5, BlackVue DR970X Plus, 70mai X800/A810, DDPAI Z60/N5): sustains 60\u201390 Mbps 4K multi-stream writes at up to 85\u00b0C (185\u00b0F) windshield heat.",
+    "trap_warning": "SUMMER WINDSHIELD SD FREEZE & VOIDED WARRANTY TRAP: Standard red/grey SanDisk Ultra or gaming A1/A2 TLC microSD cards throttle and lock into permanent read-only failure within 60\u2013120 days inside a 70\u00b0C parked car\u2014silently failing to record the exact crash you bought a dashcam for, while voiding SanDisk's non-dashcam warranty! Never insert non-Endurance cards in 4K dashcams.",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "lifepo4-dashcam-parking-battery-pack",
+    "brand": "BlackboxMyCar/Cellink",
+    "part_type": "dashcam-bom",
+    "part_type_label": "dashcam-bom",
+    "name": "96Wh Automotive LiFePO4 Dashcam Parking Battery Pack (PowerCell 8/Cellink NEO 8+ \u00b7 Zero EV 12V Drain)",
+    "oem_sku": "12.8V 7,500mAh/96Wh LiFePO4 (ACC-Only Fast Charge \u00b7 20\u201330h 2CH 4K Sentry)",
+    "price_usd": 329,
+    "replace_cycle": "1,500\u20132,000+ LiFePO4 charge cycles (5\u20137 years service life)",
+    "compatible_model_count": 8,
+    "compatible_models": [
+      {
+        "id": "powercell-8-lifepo4-parking-battery",
+        "global_name": "BlackboxMyCar PowerCell 8/Cellink NEO 8+ (96Wh LiFePO4 Dashcam Battery)",
+        "cn_name": "Cellink NEO 8+",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/powercell-8-cellink-neo-8-plus-lifepo4-ev-dashcam-battery"
+      },
+      {
+        "id": "viofo-a329",
+        "global_name": "VIOFO A329 (4K 60fps STARVIS 2 + External SSD 2CH)",
+        "cn_name": "VIOFO A329",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/viofo-a329-4k-60fps-ssd-hardwire-reliability"
+      },
+      {
+        "id": "viofo-a229-pro",
+        "global_name": "VIOFO A229 Pro (4K + 2K + IR Cabin 2CH/3CH STARVIS 2)",
+        "cn_name": "VIOFO A229 Pro",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/viofo-a229-pro-3ch-starvis-2-parking-mode-review"
+      },
+      {
+        "id": "vantrue-n4-pro",
+        "global_name": "Vantrue N4 Pro (3-Channel 4K STARVIS 2 + IR Cabin + Rear)",
+        "cn_name": "Vantrue N4 Pro",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/vantrue-n4-pro-3ch-4k-starvis-2-vp05-hardwire"
+      },
+      {
+        "id": "vantrue-n5",
+        "global_name": "Vantrue N5 (4-Channel 360\u00b0 Front/Rear + Dual IR Cabin Smash-Guard)",
+        "cn_name": "Vantrue N5",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/vantrue-n5-4-channel-360-cabin-dashcam-reliability"
+      },
+      {
+        "id": "blackvue-dr970x-2ch-plus",
+        "global_name": "BlackVue DR970X-2CH Plus (4K STARVIS 2 Stealth Cloud/LTE)",
+        "cn_name": "BlackVue DR970X-2CH Plus",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/blackvue-dr970x-2ch-plus-cloud-lte-parking-review"
+      },
+      {
+        "id": "70mai-4k-omni-x800",
+        "global_name": "70mai 4K Omni (X800 \u00b7 360\u00b0 AI Gimbal STARVIS 2 Dual)",
+        "cn_name": "70 4K X800",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/70mai-4k-omni-x800-china-vs-global-error-10042"
+      },
+      {
+        "id": "ddpai-z60-4k",
+        "global_name": "DDPAI Z60 (4K STARVIS 2 + 32GB eMMC Failover + \u03c0Link 3CH)",
+        "cn_name": "Z60/Z60 Pro",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/ddpai-z60-4k-starvis-2-emmc-china-vs-global-lock"
+      }
+    ],
+    "fit_verdict": "100% isolates overnight 4K parking surveillance from your vehicle's 12V battery: charges in ~50 mins via an ACC-switched circuit while driving and drops parked draw on Tesla 16V rails, Hyundai Ioniq 5/Kia EV6 ICCU systems, and small Toyota/Honda hybrid 12V batteries to an absolute 0.00A.",
+    "trap_warning": "USB POWERBANK CABIN FIRE & EV ICCU DRAIN TRAP: 1) NEVER leave a consumer smartphone USB Li-ion/LiPo powerbank in a 70\u00b0C sunlit car\u2014pouch NMC cells swell and catch fire, and 5V USB banks cannot trigger 3-wire ACC parking mode! 2) Never wire a 4K dashcam straight to constant BATT+ for 12\u201348h overnight sentry on EVs or hybrids\u2014use automotive LiFePO4 only.",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "hardwire-kit-multi-fuse-tap-bundle",
+    "brand": "VIOFO/Vantrue",
+    "part_type": "dashcam-bom",
+    "part_type_label": "dashcam-bom",
+    "name": "USB-C 12.4V Low-Voltage Cutoff Hardwire Kit (HK4/VP05) + All-4-Size Blade Fuse Tap Kit (Micro2 \u00b7 LP-Mini \u00b7 Mini \u00b7 ATO)",
+    "oem_sku": "HK4/VP05 3-Wire USB-C Regulator + Micro2 (9.1mm)/LP-Mini/Mini (10.9mm)/ATO (19.1mm) Add-A-Circuit Set",
+    "price_usd": 29,
+    "replace_cycle": "Permanent vehicle wiring harness (always set voltage cutoff to 12.4V!)",
+    "compatible_model_count": 8,
+    "compatible_models": [
+      {
+        "id": "viofo-a329",
+        "global_name": "VIOFO A329 (4K 60fps STARVIS 2 + External SSD 2CH)",
+        "cn_name": "VIOFO A329",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/viofo-a329-4k-60fps-ssd-hardwire-reliability"
+      },
+      {
+        "id": "viofo-a229-pro",
+        "global_name": "VIOFO A229 Pro (4K + 2K + IR Cabin 2CH/3CH STARVIS 2)",
+        "cn_name": "VIOFO A229 Pro",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/viofo-a229-pro-3ch-starvis-2-parking-mode-review"
+      },
+      {
+        "id": "vantrue-n4-pro",
+        "global_name": "Vantrue N4 Pro (3-Channel 4K STARVIS 2 + IR Cabin + Rear)",
+        "cn_name": "Vantrue N4 Pro",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/vantrue-n4-pro-3ch-4k-starvis-2-vp05-hardwire"
+      },
+      {
+        "id": "vantrue-n5",
+        "global_name": "Vantrue N5 (4-Channel 360\u00b0 Front/Rear + Dual IR Cabin Smash-Guard)",
+        "cn_name": "Vantrue N5",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/vantrue-n5-4-channel-360-cabin-dashcam-reliability"
+      },
+      {
+        "id": "70mai-4k-omni-x800",
+        "global_name": "70mai 4K Omni (X800 \u00b7 360\u00b0 AI Gimbal STARVIS 2 Dual)",
+        "cn_name": "70 4K X800",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/70mai-4k-omni-x800-china-vs-global-error-10042"
+      },
+      {
+        "id": "70mai-dash-cam-4k-a810",
+        "global_name": "70mai Dash Cam 4K A810 (Sony STARVIS 2 Dual HDR)",
+        "cn_name": "70 A810",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/70mai-4k-a810-china-region-lock-error-10042-battery"
+      },
+      {
+        "id": "ddpai-z60-4k",
+        "global_name": "DDPAI Z60 (4K STARVIS 2 + 32GB eMMC Failover + \u03c0Link 3CH)",
+        "cn_name": "Z60/Z60 Pro",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/ddpai-z60-4k-starvis-2-emmc-china-vs-global-lock"
+      },
+      {
+        "id": "ddpai-n5-dual",
+        "global_name": "DDPAI N5 Dual (4K + AI Millimeter-Wave Radar Low-Drain Kit)",
+        "cn_name": "N5 Dual",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/ddpai-n5-dual-4k-radar-parking-mode-ev-battery-drain"
+      }
+    ],
+    "fit_verdict": "Bundling all 4 automotive blade fuse tap geometries\u2014Micro2 (9.1mm: Hyundai/Kia/Ford/Toyota), Low-Profile Mini (10.9\u00d78.7mm: Honda/Subaru/Nissan), Mini ATM (10.9\u00d716.3mm), and Regular ATO (19.1mm: VW/BMW/Trucks)\u2014eliminates mid-install hardware-store runs while enabling automatic ACC parking-mode switching with 12.4V battery cutoff protection.",
+    "trap_warning": "WRONG HARDWIRE BRAND & AIRBAG FUSE SAFETY TRAP: 1) Brand 3-wire ACC sense pins are NOT interchangeable\u2014use VIOFO HK4 for VIOFO, Vantrue VP05 for Vantrue, and 70mai UP03 for 70mai! 2) Always verify BATT+ (12V key-off) and ACC (12V key-on ONLY) with a $12 digital multimeter in 30 seconds, orient the Add-A-Circuit line-side pin correctly, and NEVER tap Airbag/SRS, ECU, Brake, or ADAS safety fuses!",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "cpl-anti-glare-polarizing-filter-dashcam",
+    "brand": "VIOFO/Vantrue/70mai",
+    "part_type": "dashcam-bom",
+    "part_type_label": "dashcam-bom",
+    "name": "Model-Matched Circular Polarizing Lens (CPL) Anti-Glare Windshield Filter (Cuts Dashboard Reflection)",
+    "oem_sku": "VIOFO CPL-500 (A329)/CPL-300 (A229 Pro Included)/Vantrue 40mm CPL (N4 Pro & N5)",
+    "price_usd": 22,
+    "replace_cycle": "Optical multi-coated glass (wipe gently with microfiber lens cloth; never alcohol sprays)",
+    "compatible_model_count": 5,
+    "compatible_models": [
+      {
+        "id": "viofo-a329",
+        "global_name": "VIOFO A329 (4K 60fps STARVIS 2 + External SSD 2CH)",
+        "cn_name": "VIOFO A329",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/viofo-a329-4k-60fps-ssd-hardwire-reliability"
+      },
+      {
+        "id": "viofo-a229-pro",
+        "global_name": "VIOFO A229 Pro (4K + 2K + IR Cabin 2CH/3CH STARVIS 2)",
+        "cn_name": "VIOFO A229 Pro",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/viofo-a229-pro-3ch-starvis-2-parking-mode-review"
+      },
+      {
+        "id": "vantrue-n4-pro",
+        "global_name": "Vantrue N4 Pro (3-Channel 4K STARVIS 2 + IR Cabin + Rear)",
+        "cn_name": "Vantrue N4 Pro",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/vantrue-n4-pro-3ch-4k-starvis-2-vp05-hardwire"
+      },
+      {
+        "id": "vantrue-n5",
+        "global_name": "Vantrue N5 (4-Channel 360\u00b0 Front/Rear + Dual IR Cabin Smash-Guard)",
+        "cn_name": "Vantrue N5",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/vantrue-n5-4-channel-360-cabin-dashcam-reliability"
+      },
+      {
+        "id": "blackvue-dr970x-2ch-plus",
+        "global_name": "BlackVue DR970X-2CH Plus (4K STARVIS 2 Stealth Cloud/LTE)",
+        "cn_name": "BlackVue DR970X-2CH Plus",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/blackvue-dr970x-2ch-plus-cloud-lte-parking-review"
+      }
+    ],
+    "fit_verdict": "Eliminates 90%+ of bright dashboard vent reflections and wet-road sun glare on steeply raked EV and SUV windshields\u2014often the single difference between a legible hit-and-run license plate and a washed-out white dashboard reflection.",
+    "trap_warning": "CROSS-MODEL CPL LENS BEZEL MISMATCH TRAP: Dashcam CPL filters are NOT universal! VIOFO A229 Pro ALREADY includes CPL-300 in the box (don't double-buy!), VIOFO A329 uses the larger new CPL-500 housing, Vantrue N4 Pro & N5 share a 40mm screw-on ring, and 70mai 4K Omni X800's rotating gimbal pod cannot accept bulky slip-on box filters without jamming gimbal calibration!",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "wd-red-plus-cmr-nas-hdd-4pack",
+    "brand": "Western Digital",
+    "part_type": "nas-bom",
+    "part_type_label": "nas-bom",
+    "name": "Western Digital WD Red Plus 8TB/12TB 3.5\" 100% CMR NAS Hard Drive (NASware 3.0 \u00b7 RAID5 & ZFS Safe)",
+    "oem_sku": "WD80EFPX (8TB CMR 5640RPM 256MB)/WD120EFBX (12TB CMR) \u2014 Strictly Zero SMR!",
+    "price_usd": 179,
+    "replace_cycle": "24/7 RAID duty (180 TB/yr workload \u00b7 1M hr MTBF \u00b7 Run monthly SMART Extended test)",
+    "compatible_model_count": 9,
+    "compatible_models": [
+      {
+        "id": "wd-red-plus-cmr-raid-bundle",
+        "global_name": "WD Red Plus/Red Pro 12TB\u201316TB 100% CMR 4-Drive NAS Array (Zero SMR Crash)",
+        "cn_name": "Plus/Pro CMR",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/wd-red-plus-pro-cmr-vs-smr-nas-hard-drive-raid-reliability"
+      },
+      {
+        "id": "ugreen-nasync-dxp4800-plus",
+        "global_name": "UGREEN NASync DXP4800 Plus (4-Bay 10GbE + Pentium Gold 8505 \u00b7 Unlocked M.2)",
+        "cn_name": "NAS DXP4800 Plus",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/ugreen-nasync-dxp4800-plus-10gbe-vs-synology-cn-version"
+      },
+      {
+        "id": "ugreen-nasync-dxp6800-pro",
+        "global_name": "UGREEN NASync DXP6800 Pro (6-Bay Dual 10GbE + Dual Thunderbolt 4 \u00b7 Core i5-1235U)",
+        "cn_name": "NAS DXP6800 Pro",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/ugreen-nasync-dxp6800-pro-dual-10gbe-thunderbolt-4-studio-nas"
+      },
+      {
+        "id": "ugreen-nasync-dxp2800",
+        "global_name": "UGREEN NASync DXP2800 (2-Bay Intel N100 + Dual Unlocked M.2 + 2.5GbE)",
+        "cn_name": "NAS DXP2800",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/ugreen-nasync-dxp2800-2-bay-n100-m2-vs-synology-ds224-plus"
+      },
+      {
+        "id": "terramaster-f4-424-pro",
+        "global_name": "TerraMaster F4-424 Pro (4-Bay 8-Core Core i3-N305 + 32GB DDR5 \u00b7 Unraid/TrueNAS King)",
+        "cn_name": "F4-424 Pro",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/terramaster-f4-424-pro-i3-n305-32gb-truenas-unraid-review"
+      },
+      {
+        "id": "terramaster-f6-424-max",
+        "global_name": "TerraMaster F6-424 Max (6-Bay 10-Core Core i5-1235U + Dual 10GbE)",
+        "cn_name": "F6-424 Max",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/terramaster-f6-424-max-6-bay-dual-10gbe-i5-1235u"
+      },
+      {
+        "id": "minisforum-n5-pro",
+        "global_name": "Minisforum N5 Pro (5-Bay Ryzen AI 9 HX PRO 370 \u00b7 ECC DDR5 + 10GbE + OCuLink ZFS)",
+        "cn_name": "N5 Pro",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/minisforum-n5-pro-ryzen-ai-ecc-zfs-10gbe-nas"
+      },
+      {
+        "id": "synology-ds925-plus",
+        "global_name": "Synology DiskStation DS925+ (4-Bay Dual 2.5GbE \u00b7 DSM 7.3 M.2 Pool Lock Analysis)",
+        "cn_name": "DS925+",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/synology-ds925-plus-dsm-7-3-m2-nvme-storage-pool-lock"
+      },
+      {
+        "id": "synology-ds423-plus",
+        "global_name": "Synology DiskStation DS423+ (4-Bay Celeron J4125 Plex Classic \u00b7 1GbE Bottleneck)",
+        "cn_name": "DS423+",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/synology-ds423-plus-j4125-plex-vs-ugreen-dxp4800-plus"
+      }
+    ],
+    "fit_verdict": "100% Conventional Magnetic Recording (CMR) with TLER RAID error-recovery controls: installs cleanly in UGREEN NASync, TerraMaster, Minisforum ZFS, and Synology DSM 7.3 SATA bays (quiet 5,640 RPM helium/air thermals with sustained 185\u2013215 MB/s RAID5 parity rebuilds).",
+    "trap_warning": "FATAL SMR RAID5 REBUILD CRASH & OEM WHITE-LABEL TRAP: 1) NEVER buy non-Plus 'WD Red' (WD20EFAX\u2013WD60EFAX) or cheap desktop Seagate BarraCuda Compute SMR drives\u2014shingled SMR write stalls (>5s timeouts) drop healthy drives out of RAID5/ZFS arrays mid-rebuild! 2) Avoid grey-market 'recertified/OEM' drives stripped of regional 3-year WD warranty.",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "wd-red-sn700-nvme-nas-cache",
+    "brand": "Western Digital/Lexar",
+    "part_type": "nas-bom",
+    "part_type_label": "nas-bom",
+    "name": "WD Red SN700 1TB/2TB High-Endurance NAS NVMe M.2 2280 SSD (2,000\u20132,500 TBW \u00b7 Docker & ZFS L2ARC Safe)",
+    "oem_sku": "WDS100T1R0C (1TB \u00b7 2,000 TBW)/WDS200T1R0C (2TB \u00b7 2,500 TBW)/Lexar NM790 PCIe 4.0",
+    "price_usd": 119,
+    "replace_cycle": "2,000\u20135,100 TBW enterprise-grade endurance (5-year warranty \u00b7 Always apply M.2 thermal pad)",
+    "compatible_model_count": 8,
+    "compatible_models": [
+      {
+        "id": "ugreen-nasync-dxp4800-plus",
+        "global_name": "UGREEN NASync DXP4800 Plus (4-Bay 10GbE + Pentium Gold 8505 \u00b7 Unlocked M.2)",
+        "cn_name": "NAS DXP4800 Plus",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/ugreen-nasync-dxp4800-plus-10gbe-vs-synology-cn-version"
+      },
+      {
+        "id": "ugreen-nasync-dxp6800-pro",
+        "global_name": "UGREEN NASync DXP6800 Pro (6-Bay Dual 10GbE + Dual Thunderbolt 4 \u00b7 Core i5-1235U)",
+        "cn_name": "NAS DXP6800 Pro",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/ugreen-nasync-dxp6800-pro-dual-10gbe-thunderbolt-4-studio-nas"
+      },
+      {
+        "id": "ugreen-nasync-dxp2800",
+        "global_name": "UGREEN NASync DXP2800 (2-Bay Intel N100 + Dual Unlocked M.2 + 2.5GbE)",
+        "cn_name": "NAS DXP2800",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/ugreen-nasync-dxp2800-2-bay-n100-m2-vs-synology-ds224-plus"
+      },
+      {
+        "id": "terramaster-f4-424-pro",
+        "global_name": "TerraMaster F4-424 Pro (4-Bay 8-Core Core i3-N305 + 32GB DDR5 \u00b7 Unraid/TrueNAS King)",
+        "cn_name": "F4-424 Pro",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/terramaster-f4-424-pro-i3-n305-32gb-truenas-unraid-review"
+      },
+      {
+        "id": "terramaster-f6-424-max",
+        "global_name": "TerraMaster F6-424 Max (6-Bay 10-Core Core i5-1235U + Dual 10GbE)",
+        "cn_name": "F6-424 Max",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/terramaster-f6-424-max-6-bay-dual-10gbe-i5-1235u"
+      },
+      {
+        "id": "minisforum-n5-pro",
+        "global_name": "Minisforum N5 Pro (5-Bay Ryzen AI 9 HX PRO 370 \u00b7 ECC DDR5 + 10GbE + OCuLink ZFS)",
+        "cn_name": "N5 Pro",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/minisforum-n5-pro-ryzen-ai-ecc-zfs-10gbe-nas"
+      },
+      {
+        "id": "synology-ds925-plus",
+        "global_name": "Synology DiskStation DS925+ (4-Bay Dual 2.5GbE \u00b7 DSM 7.3 M.2 Pool Lock Analysis)",
+        "cn_name": "DS925+",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/synology-ds925-plus-dsm-7-3-m2-nvme-storage-pool-lock"
+      },
+      {
+        "id": "synology-ds423-plus",
+        "global_name": "Synology DiskStation DS423+ (4-Bay Celeron J4125 Plex Classic \u00b7 1GbE Bottleneck)",
+        "cn_name": "DS423+",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/synology-ds423-plus-j4125-plex-vs-ugreen-dxp4800-plus"
+      }
+    ],
+    "fit_verdict": "Delivers 3\u00d7\u20134\u00d7 the write endurance (2,000 TBW on 1TB) of ordinary PC gaming SSDs\u2014forming blazing-fast unlocked Docker/VM storage pools and R/W caches on UGREEN NASync, TerraMaster, and Minisforum N5 Pro (note: Micron shut down Crucial consumer SSD/RAM retail in 2025/2026, making WD Red SN700 and Lexar NM790 the top verified choices).",
+    "trap_warning": "SYNOLOGY DSM 7.3 M.2 POOL HARD-LOCK & QLC BURNOUT TRAP: 1) Even under DSM 7.3, Synology DS925+ and DS423+ STILL HARD-BLOCK third-party M.2 NVMe SSDs from creating official M.2 Storage Pools in DSM UI (only Synology SNV3410 works without SSH scripts)! 2) Never use cheap QLC desktop SSDs for 24/7 RAID1 write caching\u2014they burn through TBW in <12 months.",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "cyberpower-avr-usb-nut-ups-nas",
+    "brand": "CyberPower/APC",
+    "part_type": "nas-bom",
+    "part_type_label": "nas-bom",
+    "name": "CyberPower PFC Sinewave 1500VA/1000W USB-HID UPS (Linux NUT Auto-Shutdown for NAS RAID Protection)",
+    "oem_sku": "CP1500PFCLCD (120V US/JP)/CP1350EPFCLCD & APC BX1600MI (230V EU Schuko/UK) \u00b7 USB-HID NUT 0764",
+    "price_usd": 219,
+    "replace_cycle": "Replace internal sealed lead-acid battery cartridge every 3\u20135 years",
+    "compatible_model_count": 9,
+    "compatible_models": [
+      {
+        "id": "ugreen-nasync-dxp4800-plus",
+        "global_name": "UGREEN NASync DXP4800 Plus (4-Bay 10GbE + Pentium Gold 8505 \u00b7 Unlocked M.2)",
+        "cn_name": "NAS DXP4800 Plus",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/ugreen-nasync-dxp4800-plus-10gbe-vs-synology-cn-version"
+      },
+      {
+        "id": "ugreen-nasync-dxp6800-pro",
+        "global_name": "UGREEN NASync DXP6800 Pro (6-Bay Dual 10GbE + Dual Thunderbolt 4 \u00b7 Core i5-1235U)",
+        "cn_name": "NAS DXP6800 Pro",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/ugreen-nasync-dxp6800-pro-dual-10gbe-thunderbolt-4-studio-nas"
+      },
+      {
+        "id": "ugreen-nasync-dxp2800",
+        "global_name": "UGREEN NASync DXP2800 (2-Bay Intel N100 + Dual Unlocked M.2 + 2.5GbE)",
+        "cn_name": "NAS DXP2800",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/ugreen-nasync-dxp2800-2-bay-n100-m2-vs-synology-ds224-plus"
+      },
+      {
+        "id": "terramaster-f4-424-pro",
+        "global_name": "TerraMaster F4-424 Pro (4-Bay 8-Core Core i3-N305 + 32GB DDR5 \u00b7 Unraid/TrueNAS King)",
+        "cn_name": "F4-424 Pro",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/terramaster-f4-424-pro-i3-n305-32gb-truenas-unraid-review"
+      },
+      {
+        "id": "terramaster-f6-424-max",
+        "global_name": "TerraMaster F6-424 Max (6-Bay 10-Core Core i5-1235U + Dual 10GbE)",
+        "cn_name": "F6-424 Max",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/terramaster-f6-424-max-6-bay-dual-10gbe-i5-1235u"
+      },
+      {
+        "id": "minisforum-n5-pro",
+        "global_name": "Minisforum N5 Pro (5-Bay Ryzen AI 9 HX PRO 370 \u00b7 ECC DDR5 + 10GbE + OCuLink ZFS)",
+        "cn_name": "N5 Pro",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/minisforum-n5-pro-ryzen-ai-ecc-zfs-10gbe-nas"
+      },
+      {
+        "id": "synology-ds925-plus",
+        "global_name": "Synology DiskStation DS925+ (4-Bay Dual 2.5GbE \u00b7 DSM 7.3 M.2 Pool Lock Analysis)",
+        "cn_name": "DS925+",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/synology-ds925-plus-dsm-7-3-m2-nvme-storage-pool-lock"
+      },
+      {
+        "id": "synology-ds423-plus",
+        "global_name": "Synology DiskStation DS423+ (4-Bay Celeron J4125 Plex Classic \u00b7 1GbE Bottleneck)",
+        "cn_name": "DS423+",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/synology-ds423-plus-j4125-plex-vs-ugreen-dxp4800-plus"
+      },
+      {
+        "id": "wd-red-plus-cmr-raid-bundle",
+        "global_name": "WD Red Plus/Red Pro 12TB\u201316TB 100% CMR 4-Drive NAS Array (Zero SMR Crash)",
+        "cn_name": "Plus/Pro CMR",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/wd-red-plus-pro-cmr-vs-smr-nas-hard-drive-raid-reliability"
+      }
+    ],
+    "fit_verdict": "Plug-and-play USB-HID communication with Linux Network UPS Tools (`usbhid-ups` driver) built into UGOS Pro, Synology DSM, TerraMaster TOS 6, TrueNAS Scale, and Unraid\u2014gracefully unmounting Btrfs/ZFS/RAID5 volumes 2 minutes into a power outage so parity stripes never corrupt.",
+    "trap_warning": "DUMB NO-USB UPS & 120V/230V GRID MISMATCH TRAP: 1) Cheap surge-bar UPS units WITHOUT a USB-HID data port cannot signal your NAS to shut down\u2014when the battery dies 15 minutes later, your NAS still crashes hard mid-write! 2) Match exact regional AC voltage/outlets (120V NEMA CP1500PFCLCD for US/CA vs 230V Schuko CP1350EPFCLCD/APC BX1600MI for DE/EU).",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "triple-laser-anti-speckle-alr-screen",
+    "brand": "WUPRO Cinema/NothingProjector",
+    "part_type": "projector-bom",
+    "part_type_label": "projector-bom",
+    "name": "100\"\u2013120\" Anti-Speckle Long-Throw Fresnel ALR/1.0 Matte White 4K Screen (Tames RGB Triple-Laser Speckle)",
+    "oem_sku": "Long-Throw Fresnel Optical ALR (0.8\u20131.1 Gain \u00b7 85% Ambient Reject) or Reference 1.0-Gain ISF Matte White",
+    "price_usd": 449,
+    "replace_cycle": "10+ year tensioned optical PVC/Fresnel multi-layer structure (dust with dry microfiber only)",
+    "compatible_model_count": 10,
+    "compatible_models": [
+      {
+        "id": "hisense-c2-ultra",
+        "global_name": "Hisense C2 Ultra (3,000 ANSI TriChroma 4K + 1.67x Optical Zoom + JBL Sub)",
+        "cn_name": "Vidda C2 Ultra",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/hisense-c2-ultra-vs-vidda-c2-ultra-china-rom-optical-zoom"
+      },
+      {
+        "id": "hisense-c2-pro",
+        "global_name": "Hisense C2 Pro (2,600 ANSI TriChroma 4K + 1.67x Optical Zoom)",
+        "cn_name": "Vidda C2 Pro/C2S",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/hisense-c2-pro-vs-vidda-c2-pro-optical-zoom-value"
+      },
+      {
+        "id": "valerion-visionmaster-pro-2",
+        "global_name": "Valerion VisionMaster Pro 2 (3,000 ISO RGB Laser \u00b7 15,000:1 EBL + Optical Zoom)",
+        "cn_name": "Valerion VisionMaster Pro 2",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/valerion-visionmaster-pro-2-triple-laser-ebl-contrast-review"
+      },
+      {
+        "id": "valerion-visionmaster-max",
+        "global_name": "Valerion VisionMaster Max (3,500 ISO \u00b7 \u00b1105% Optical Lens Shift + Dynamic Iris)",
+        "cn_name": "Valerion VisionMaster Max",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/valerion-visionmaster-max-optical-lens-shift-dynamic-iris"
+      },
+      {
+        "id": "xgimi-horizon-s-max",
+        "global_name": "XGIMI Horizon S Max (3,100 ISO Dual Light 2.0 IMAX 4K Gimbal)",
+        "cn_name": "RS 10 Ultra/RS 10 Plus",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/xgimi-horizon-s-max-vs-rs-10-ultra-china-rom-netflix"
+      },
+      {
+        "id": "xgimi-horizon-ultra",
+        "global_name": "XGIMI Horizon Ultra (2,300 ISO Dual Light + 1.25x Optical Zoom 4K)",
+        "cn_name": "RS Pro 3",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/xgimi-horizon-ultra-vs-rs-pro-3-optical-zoom-reliability"
+      },
+      {
+        "id": "jmgo-n1s-ultra-4k",
+        "global_name": "JMGO N1S Ultra 4K (2,800 ISO MALC 2.0 Triple Laser \u00b7 Google TV Gimbal)",
+        "cn_name": "N1S Ultra 4K",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/jmgo-n1s-ultra-4k-china-bonfire-os-vs-global-google-tv"
+      },
+      {
+        "id": "dangbei-mp1-max",
+        "global_name": "Dangbei MP1 Max (3,100 ISO Triple-Laser + LED Hybrid Gimbal \u00b7 Google TV)",
+        "cn_name": "F7 Pro/X5 Ultra",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/dangbei-mp1-max-hybrid-laser-gimbal-google-tv-vs-cn-os"
+      },
+      {
+        "id": "dangbei-mars-pro-2",
+        "global_name": "Dangbei Mars Pro 2/DBOX02 (2,450 ISO ALPD Speckle-Free Laser \u00b7 Google TV)",
+        "cn_name": "X5 Pro/DBOX02",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/dangbei-mars-pro-2-dbox02-alpd-speckle-free-vs-cn-x5s"
+      },
+      {
+        "id": "benq-w2720i",
+        "global_name": "BenQ W2720i (2,500 ANSI 4LED \u00b7 Factory \u0394E<2 + 1.3x Zoom & Vertical Lens Shift)",
+        "cn_name": "W2720i",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/benq-w2720i-4led-optical-lens-shift-calibrated-cinema"
+      }
+    ],
+    "fit_verdict": "Engineered specifically for coherent 110% BT.2020 pure-RGB triple-laser gimbals (Hisense C2 Ultra/Pro, Valerion Pro 2/Max, JMGO N1S Ultra): micro-structured anti-speckle diffusion eliminates shimmering rainbow 'oil-slick' grain in bright sky/snow scenes while boosting living-room black floor.",
+    "trap_warning": "UST SCREEN BLACKOUT & CHEAP SILVER-GAIN SPECKLE TRAP: 1) NEVER pair a long-throw gimbal projector with an Ultra-Short-Throw (UST) sawtooth CLR screen\u2014UST lenticular ridges are angled for light coming from BELOW and will reflect ceiling/table gimbal light straight into the floor (90% dark image)! 2) Avoid cheap $80 1.5-gain metallic grey/fiberglass cloths\u2014they amplify RGB triple-laser speckle 3\u00d7 worse!",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "heavy-duty-gimbal-floor-stand-optical-hdmi",
+    "brand": "XGIMI/Valerion/RUIPRO",
+    "part_type": "projector-bom",
+    "part_type_label": "projector-bom",
+    "name": "8kg-Rated Aluminum Floor/Sofa Stand (1/4\"-20) + 10m 48Gbps Fiber-Optic HDMI 2.1 eARC Cable Bundle",
+    "oem_sku": "Heavy-Base 1/4\"-20 Gimbal Floor Mount + Directional Active Optical 48Gbps 4K120 Dolby Vision HDMI 2.1",
+    "price_usd": 129,
+    "replace_cycle": "Permanent cinema mounting & lossless 48Gbps optical run (observe Source \u2192 Display plug arrow!)",
+    "compatible_model_count": 10,
+    "compatible_models": [
+      {
+        "id": "xgimi-horizon-s-max",
+        "global_name": "XGIMI Horizon S Max (3,100 ISO Dual Light 2.0 IMAX 4K Gimbal)",
+        "cn_name": "RS 10 Ultra/RS 10 Plus",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/xgimi-horizon-s-max-vs-rs-10-ultra-china-rom-netflix"
+      },
+      {
+        "id": "xgimi-horizon-ultra",
+        "global_name": "XGIMI Horizon Ultra (2,300 ISO Dual Light + 1.25x Optical Zoom 4K)",
+        "cn_name": "RS Pro 3",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/xgimi-horizon-ultra-vs-rs-pro-3-optical-zoom-reliability"
+      },
+      {
+        "id": "hisense-c2-ultra",
+        "global_name": "Hisense C2 Ultra (3,000 ANSI TriChroma 4K + 1.67x Optical Zoom + JBL Sub)",
+        "cn_name": "Vidda C2 Ultra",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/hisense-c2-ultra-vs-vidda-c2-ultra-china-rom-optical-zoom"
+      },
+      {
+        "id": "hisense-c2-pro",
+        "global_name": "Hisense C2 Pro (2,600 ANSI TriChroma 4K + 1.67x Optical Zoom)",
+        "cn_name": "Vidda C2 Pro/C2S",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/hisense-c2-pro-vs-vidda-c2-pro-optical-zoom-value"
+      },
+      {
+        "id": "valerion-visionmaster-pro-2",
+        "global_name": "Valerion VisionMaster Pro 2 (3,000 ISO RGB Laser \u00b7 15,000:1 EBL + Optical Zoom)",
+        "cn_name": "Valerion VisionMaster Pro 2",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/valerion-visionmaster-pro-2-triple-laser-ebl-contrast-review"
+      },
+      {
+        "id": "valerion-visionmaster-max",
+        "global_name": "Valerion VisionMaster Max (3,500 ISO \u00b7 \u00b1105% Optical Lens Shift + Dynamic Iris)",
+        "cn_name": "Valerion VisionMaster Max",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/valerion-visionmaster-max-optical-lens-shift-dynamic-iris"
+      },
+      {
+        "id": "jmgo-n1s-ultra-4k",
+        "global_name": "JMGO N1S Ultra 4K (2,800 ISO MALC 2.0 Triple Laser \u00b7 Google TV Gimbal)",
+        "cn_name": "N1S Ultra 4K",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/jmgo-n1s-ultra-4k-china-bonfire-os-vs-global-google-tv"
+      },
+      {
+        "id": "dangbei-mp1-max",
+        "global_name": "Dangbei MP1 Max (3,100 ISO Triple-Laser + LED Hybrid Gimbal \u00b7 Google TV)",
+        "cn_name": "F7 Pro/X5 Ultra",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/dangbei-mp1-max-hybrid-laser-gimbal-google-tv-vs-cn-os"
+      },
+      {
+        "id": "dangbei-mars-pro-2",
+        "global_name": "Dangbei Mars Pro 2/DBOX02 (2,450 ISO ALPD Speckle-Free Laser \u00b7 Google TV)",
+        "cn_name": "X5 Pro/DBOX02",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/dangbei-mars-pro-2-dbox02-alpd-speckle-free-vs-cn-x5s"
+      },
+      {
+        "id": "benq-w2720i",
+        "global_name": "BenQ W2720i (2,500 ANSI 4LED \u00b7 Factory \u0394E<2 + 1.3x Zoom & Vertical Lens Shift)",
+        "cn_name": "W2720i",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/benq-w2720i-4led-optical-lens-shift-calibrated-cinema"
+      }
+    ],
+    "fit_verdict": "Tucks cleanly behind your sofa center-line so your gimbal projector shoots at 0\u00b0\u20135\u00b0 (saving 100% of all 8.3 million native 4K pixels instead of losing 38% on a corner nightstand!), while active fiber-optic HDMI 2.1 carries uncompressed 4K 120Hz Dolby Vision & Dolby Atmos eARC over 10\u201315 meters without black-screen dropouts.",
+    "trap_warning": "FLIMSY CAMERA TRIPOD TIP-OVER & PASSIVE COPPER HDMI DROPOUT TRAP: 1) Never mount a 5.5\u20136.5 kg $2,500 laser projector on a lightweight $25 aluminum camera tripod\u2014one pet bump tips 6 kg of optics onto hardwood! 2) Passive copper HDMI cables >5 meters fail 48Gbps 4K120/HDR handshakes; use directional Fiber-Optic HDMI 2.1 (`Source` to AVR/PS5, `Display` to projector).",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "airline-98wh-spare-sea-scooter-battery",
+    "brand": "LEFEET/Sublue/Chasing",
+    "part_type": "water-bom",
+    "part_type_label": "water-bom",
+    "name": "IATA <98Wh Airline Carry-On Spare Sea Scooter/ROV Battery Pack (UN38.3 Certified \u00b7 Doubles Island Dive Runtime)",
+    "oem_sku": "LEFEET S1 Pro 97.68Wh/LEFEET P1 100Wh PD3.1/Sublue MixPro 98Wh Flight Pack/Chasing M2 97.68Wh",
+    "price_usd": 169,
+    "replace_cycle": "Store at 50%\u201360% charge over winter; top up every 90 days to prevent BMS deep-discharge sleep",
+    "compatible_model_count": 5,
+    "compatible_models": [
+      {
+        "id": "lefeet-s1-pro",
+        "global_name": "LEFEET S1 Pro (97.68Wh IATA Carry-On Modular Scuba & SUP Scooter \u00b7 40m)",
+        "cn_name": "LEFEET S1 Pro",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/lefeet-s1-pro-97wh-airline-carry-on-sup-scuba-review"
+      },
+      {
+        "id": "lefeet-p1",
+        "global_name": "LEFEET P1/P1 XR (60m CNC Aluminum Scuba DPV \u00b7 100Wh Flight vs 160Wh XR + 100W USB-C)",
+        "cn_name": "LEFEET P1 & P1 XR",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/lefeet-p1-vs-p1-xr-100wh-160wh-usbc-60m-scuba-dpv"
+      },
+      {
+        "id": "lefeet-c1-seagull",
+        "global_name": "LEFEET C1 Seagull (97.2Wh IATA Carry-On Twin-Propeller Family & Reef Sea Scooter \u00b7 30m)",
+        "cn_name": "LEFEET C1 Seagull",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/lefeet-c1-seagull-97wh-twin-prop-airline-sea-scooter-review"
+      },
+      {
+        "id": "sublue-mixpro",
+        "global_name": "Sublue WhiteShark MixPro (40m Twin-Propeller Sea Scooter \u00b7 98Wh Flight vs 122Wh Battery Trap)",
+        "cn_name": "Sublue WhiteShark MixPro",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/sublue-whiteshark-mixpro-98wh-vs-122wh-flight-battery-review"
+      },
+      {
+        "id": "chasing-m2-pro-rov",
+        "global_name": "Chasing M2 S (97.68Wh Flight) vs M2 Pro (300Wh 150m 8-Thruster ROV) & White-Label UN38.3 Audit",
+        "cn_name": "Chasing M2 S/M2 Pro vs UN38.3",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/chasing-m2-s-97wh-vs-m2-pro-300wh-rov-white-label-un383-trap"
+      }
+    ],
+    "fit_verdict": "The #1 legal loophole for island dive trips: while IATA DGR 2.3.5.9 bans single >160Wh sea-scooter batteries on passenger flights, airlines allow MULTIPLE spare \u2264100Wh (97.2Wh/97.68Wh/98Wh) UN38.3-certified packs in your cabin carry-on bag (with terminals taped/capped)\u2014giving you 90\u2013140 minutes of continuous reef or SUP thrust without airline pre-approval!",
+    "trap_warning": "CHECKED-BAGGAGE CONFISCATION & MODEL PINOUT TRAP: 1) NEVER put spare lithium batteries in checked hold luggage\u2014airport X-ray screeners confiscate 100% of checked lithium packs! 2) Match exact brand/series voltage & pinout (LEFEET S1 Pro 97.68Wh packs do NOT fit LEFEET P1, C1, or Sublue MixPro; Sublue MixPro standard 122Wh pack requires airline approval unless you buy the 98Wh flight pack!).",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "universal-sup-fin-box-adapter-us-slidein",
+    "brand": "Boost Fin/Asiwo Sports",
+    "part_type": "water-bom",
+    "part_type_label": "water-bom",
+    "name": "Electric SUP Fin-Box Adapter Kit (9\" US Fin Box Screw-Track vs. EU Decathlon Itiwit Slide-In & Flip-Lock)",
+    "oem_sku": "US Fin Box T-Nut Plate + 34mm Slide-In Pin Adapter (Itiwit/Aqua Marina) + Quick-Clip Flip-Lock Adapter",
+    "price_usd": 39,
+    "replace_cycle": "Rinse locking pin & fiberglass rail in fresh water after every saltwater paddle session",
+    "compatible_model_count": 5,
+    "compatible_models": [
+      {
+        "id": "lefeet-s1-pro",
+        "global_name": "LEFEET S1 Pro (97.68Wh IATA Carry-On Modular Scuba & SUP Scooter \u00b7 40m)",
+        "cn_name": "LEFEET S1 Pro",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/lefeet-s1-pro-97wh-airline-carry-on-sup-scuba-review"
+      },
+      {
+        "id": "lefeet-p1",
+        "global_name": "LEFEET P1/P1 XR (60m CNC Aluminum Scuba DPV \u00b7 100Wh Flight vs 160Wh XR + 100W USB-C)",
+        "cn_name": "LEFEET P1 & P1 XR",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/lefeet-p1-vs-p1-xr-100wh-160wh-usbc-60m-scuba-dpv"
+      },
+      {
+        "id": "waydoo-subnado",
+        "global_name": "Waydoo Subnado (98Wh IATA Carry-On Forearm-Wearable & Quick-Slide SUP Thruster \u00b7 60m)",
+        "cn_name": "Waydoo Subnado",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/waydoo-subnado-98wh-airline-wearable-sup-thruster-review"
+      },
+      {
+        "id": "boost-fin-electric-sup",
+        "global_name": "Boost Fin (77.7Wh Airline-Legal Electric SUP & Surf Fin Motor \u00b7 US Fin Box + Slide-In Adapters)",
+        "cn_name": "",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/boost-fin-electric-sup-motor-78wh-us-fin-box-vs-slide-in-itiwit"
+      },
+      {
+        "id": "asiwo-u1-electric-sup-fin",
+        "global_name": "Asiwo U1 (2-in-1 17kgf Electric SUP Fin & 50m Scuba DPV \u00b7 US Fin Box + Slide-In Included)",
+        "cn_name": "Asiwo U1",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/asiwo-u1-electric-sup-fin-scuba-dpv-us-box-slide-in-review"
+      }
+    ],
+    "fit_verdict": "Eliminates the #1 cause of ruined beach weekends: lets LEFEET S1 Pro/P1 SUP mounts, Waydoo Subnado quick-release brackets, Boost Fin, and Asiwo U1 electric SUP motors lock rock-solid into European inflatable SUPs (Decathlon Itiwit, Aqua Marina, Bluefin Slide-In slots), Red Paddle/NSP Flip-Lock boxes, OR classic 9-inch US Fin Boxes.",
+    "trap_warning": "WRONG FIN-BOX GEOMETRY TRAP (#1 EUROPE RETURN!): 70%+ of European inflatable paddleboards use a 32\u201335 mm tapered Slide-In cross-pin slot, whereas hard surfboards use a 9-inch narrow straight US Fin Box with a square brass T-nut! Flip your SUP upside-down BEFORE ordering so you don't arrive at the lake unable to mount your thruster.",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "scuba-dual-mount-silicone-oring-grease-kit",
+    "brand": "LEFEET/Sublue/Trident",
+    "part_type": "water-bom",
+    "part_type_label": "water-bom",
+    "name": "Dual-Jet/Scuba Tank Mount + 100% Food-Grade Silicone O-Ring Grease & Coiled Safety Leash Kit",
+    "oem_sku": "2-in-1 Dual Handlebar/Scuba Tank Bracket + Pure Silicone O-Ring Grease (0% Petroleum) + Stainless Coiled Leash",
+    "price_usd": 34,
+    "replace_cycle": "Inspect & lightly lubricate O-rings every 5\u201310 saltwater dives; rinse leash swivel in fresh water",
+    "compatible_model_count": 9,
+    "compatible_models": [
+      {
+        "id": "lefeet-s1-pro",
+        "global_name": "LEFEET S1 Pro (97.68Wh IATA Carry-On Modular Scuba & SUP Scooter \u00b7 40m)",
+        "cn_name": "LEFEET S1 Pro",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/lefeet-s1-pro-97wh-airline-carry-on-sup-scuba-review"
+      },
+      {
+        "id": "lefeet-p1",
+        "global_name": "LEFEET P1/P1 XR (60m CNC Aluminum Scuba DPV \u00b7 100Wh Flight vs 160Wh XR + 100W USB-C)",
+        "cn_name": "LEFEET P1 & P1 XR",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/lefeet-p1-vs-p1-xr-100wh-160wh-usbc-60m-scuba-dpv"
+      },
+      {
+        "id": "lefeet-c1-seagull",
+        "global_name": "LEFEET C1 Seagull (97.2Wh IATA Carry-On Twin-Propeller Family & Reef Sea Scooter \u00b7 30m)",
+        "cn_name": "LEFEET C1 Seagull",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/lefeet-c1-seagull-97wh-twin-prop-airline-sea-scooter-review"
+      },
+      {
+        "id": "waydoo-subnado",
+        "global_name": "Waydoo Subnado (98Wh IATA Carry-On Forearm-Wearable & Quick-Slide SUP Thruster \u00b7 60m)",
+        "cn_name": "Waydoo Subnado",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/waydoo-subnado-98wh-airline-wearable-sup-thruster-review"
+      },
+      {
+        "id": "sublue-mixpro",
+        "global_name": "Sublue WhiteShark MixPro (40m Twin-Propeller Sea Scooter \u00b7 98Wh Flight vs 122Wh Battery Trap)",
+        "cn_name": "Sublue WhiteShark MixPro",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/sublue-whiteshark-mixpro-98wh-vs-122wh-flight-battery-review"
+      },
+      {
+        "id": "sublue-navbow-plus",
+        "global_name": "Sublue Navbow+ (158Wh Dual-Motor 2 m/s Scuba DPV w/OLED Depth & Digital Compass \u00b7 40m)",
+        "cn_name": "Sublue Navbow+",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/sublue-navbow-plus-158wh-oled-compass-scuba-dpv-review"
+      },
+      {
+        "id": "sublue-vapor",
+        "global_name": "Sublue Vapor (384.8Wh 21kgf Pump-Jet Flagship Sea Scooter \u00b7 40m \u2014 NO Passenger Flight!)",
+        "cn_name": "Sublue Vapor",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/sublue-vapor-pump-jet-385wh-no-flight-battery-scuba-review"
+      },
+      {
+        "id": "chasing-gladius-mini-s",
+        "global_name": "Chasing Gladius Mini S (97.68Wh IATA Carry-On 100m 4K EIS Underwater ROV Drone + Claw)",
+        "cn_name": "Chasing Gladius Mini S",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/chasing-gladius-mini-s-97wh-airline-100m-4k-underwater-rov-review"
+      },
+      {
+        "id": "chasing-m2-pro-rov",
+        "global_name": "Chasing M2 S (97.68Wh Flight) vs M2 Pro (300Wh 150m 8-Thruster ROV) & White-Label UN38.3 Audit",
+        "cn_name": "Chasing M2 S/M2 Pro vs UN38.3",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/chasing-m2-s-97wh-vs-m2-pro-300wh-rov-white-label-un383-trap"
+      }
+    ],
+    "fit_verdict": "Three essential dive-saver upgrades in one low-cost kit: 1) Pure food-grade silicone grease keeps battery & hull O-rings supple to 40m\u2013100m pressure; 2) Coiled wrist/BCD safety leash prevents a neutral-buoyancy scooter from drifting off a 30m reef wall; 3) Dual-jet crossbar pairs two modular thrusters for 2\u00d7 scuba thrust.",
+    "trap_warning": "PETROLEUM VASELINE/WD-40 O-RING FLOODING DISASTER: NEVER apply Vaseline (petroleum jelly) or hardware-store WD-40 spray onto Viton/silicone dive O-rings! Hydrocarbons swell and crack rubber seals within hours, causing catastrophic 30m saltwater battery-bay flooding voided by every manufacturer warranty!",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "shelly-pro-3em-120a-zero-export-kit",
+    "brand": "Shelly/Zendure France",
+    "part_type": "balcony-solar-bom",
+    "part_type_label": "balcony-solar-bom",
+    "name": "Shelly Pro 3EM-120A DIN-Rail Smart Meter (Monophas\u00e9 & Triphas\u00e9 \u00b7 <3s Local LAN 0W Zero-Export for Enedis CACSI)",
+    "oem_sku": "Shelly Pro 3EM-120A (3\u00d7 120A Split-Core CT Clamps + RJ45 Ethernet + Wi-Fi + MQTT)",
+    "price_usd": 119,
+    "replace_cycle": "Permanent DIN-rail breaker-panel install; firmware updates via local web UI",
+    "compatible_model_count": 10,
+    "compatible_models": [
+      {
+        "id": "zendure-solarflow-800-pro",
+        "global_name": "Zendure SolarFlow 800 Pro (1.92 kWh \u00b7 4\u00d7 MPPT 2,640W PV \u00b7 800W Grid + 1,000W Off-Grid)",
+        "cn_name": "Zendure SolarFlow 800 Pro",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/zendure-solarflow-800-pro-1920wh-4mppt-nf-c-15-100-review"
+      },
+      {
+        "id": "zendure-solarflow-800",
+        "global_name": "Zendure SolarFlow 800/800 Pro (800W Bidirectional Plug-and-Play Balcony Battery System)",
+        "cn_name": "Zendure SolarFlow 800",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/zendure-solarflow-800-plug-and-play-balcony-microinverter-battery"
+      },
+      {
+        "id": "zendure-solarflow-hyper-2000",
+        "global_name": "Zendure SolarFlow Hyper 2000 (+ AB2000S)",
+        "cn_name": "Zendure SolarFlow Hyper 2000",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/zendure-solarflow-hyper-2000-winter-vde-reliability"
+      },
+      {
+        "id": "zendure-solarflow-2400-ac",
+        "global_name": "Zendure SolarFlow 2400 AC (+ AB2000S/AB3000X)",
+        "cn_name": "Zendure SolarFlow 2400 AC",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/zendure-solarflow-2400-ac-balkonkraftwerk-reliability"
+      },
+      {
+        "id": "zendure-solarflow-hub-2000-ab2000x",
+        "global_name": "Zendure SolarFlow Hub 2000 + AB2000X (1,800W Dual-MPPT Microinverter Retrofit Battery)",
+        "cn_name": "Zendure SolarFlow Hub 2000 + AB2000X",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/zendure-solarflow-hub-2000-ab2000x-cacsi-kit-review"
+      },
+      {
+        "id": "anker-solix-solarbank-2-ac",
+        "global_name": "Anker SOLIX Solarbank 2 E1600 AC (Bidirectional AC Retrofit + 1,200W Dual-MPPT \u00b7 1.6 kWh)",
+        "cn_name": "Anker SOLIX Solarbank 2 E1600 AC",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/anker-solix-solarbank-2-e1600-ac-bidirectional-tempo-review"
+      },
+      {
+        "id": "ecoflow-stream-ultra",
+        "global_name": "EcoFlow STREAM Ultra (1.92 kWh \u00b7 4\u00d7 MPPT 2,000W PV \u00b7 Dual AC Outlets & AI TOU)",
+        "cn_name": "EcoFlow STREAM Ultra",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/ecoflow-stream-ultra-balcony-solar-ai-tempo-review"
+      },
+      {
+        "id": "hoymiles-ms-a2-2240wh",
+        "global_name": "Hoymiles MS-A2 (2,240 Wh Pure AC-Coupled Fanless IP65 Balcony Battery)",
+        "cn_name": "Hoymiles MS-A2",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/hoymiles-ms-a2-2240wh-ac-coupled-balcony-battery-review"
+      },
+      {
+        "id": "marstek-jupiter-c-plus",
+        "global_name": "Marstek Jupiter C Plus (2,560 Wh All-in-One \u00b7 4\u00d7 MPPT 2,000W PV \u00b7 800W Inverter + Touchscreen)",
+        "cn_name": "Marstek Jupiter C Plus 2.56kWh",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/marstek-jupiter-c-plus-2560wh-all-in-one-balcony-solar-review"
+      },
+      {
+        "id": "marstek-venus-e",
+        "global_name": "Marstek Venus E (5.12 kWh AC-Speicher)",
+        "cn_name": "Marstek Venus E",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/marstek-venus-e-5kwh-ac-speicher-reliability"
+      }
+    ],
+    "fit_verdict": "The universal European zero-export brain: mounts inside your main breaker box (works on BOTH French single-phase Linky Monophas\u00e9 AND 3-phase Triphas\u00e9 panels) and steers Zendure, Hoymiles, Marstek, Anker & EcoFlow batteries locally over Ethernet/LAN in <3 seconds to satisfy Enedis CACSI 0W zero-export!",
+    "trap_warning": "CT CLAMP ARROW (K->L) & STEEL CABINET TRAP: 1) Always point the CT clamp arrow from Linky/Grid toward home breakers and confirm a positive +2,000W reading when boiling a kettle; 2) Inside metal electrical cabinets, wire the Shelly Pro 3EM's RJ45 Ethernet port instead of relying on weak Wi-Fi!",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "zendure-ab2000x-expansion-battery",
+    "brand": "Zendure",
+    "part_type": "balcony-solar-bom",
+    "part_type_label": "balcony-solar-bom",
+    "name": "Zendure AB2000S/AB2000X Self-Heating LiFePO4 Expansion Battery (1.92 kWh \u00b7 IP65 \u00b7 -20\u00b0C Winter Guard)",
+    "oem_sku": "Zendure AB2000S/AB2000X (1,920 Wh 48V LiFePO4 \u00b7 Aerosol Fire Suppression \u00b7 6,000 Cycles)",
+    "price_usd": 649,
+    "replace_cycle": "10-year EU warranty; keep winter minimum SoC floor at 20% during prolonged frost",
+    "compatible_model_count": 6,
+    "compatible_models": [
+      {
+        "id": "zendure-solarflow-800-pro",
+        "global_name": "Zendure SolarFlow 800 Pro (1.92 kWh \u00b7 4\u00d7 MPPT 2,640W PV \u00b7 800W Grid + 1,000W Off-Grid)",
+        "cn_name": "Zendure SolarFlow 800 Pro",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/zendure-solarflow-800-pro-1920wh-4mppt-nf-c-15-100-review"
+      },
+      {
+        "id": "zendure-solarflow-800",
+        "global_name": "Zendure SolarFlow 800/800 Pro (800W Bidirectional Plug-and-Play Balcony Battery System)",
+        "cn_name": "Zendure SolarFlow 800",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/zendure-solarflow-800-plug-and-play-balcony-microinverter-battery"
+      },
+      {
+        "id": "zendure-solarflow-hyper-2000",
+        "global_name": "Zendure SolarFlow Hyper 2000 (+ AB2000S)",
+        "cn_name": "Zendure SolarFlow Hyper 2000",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/zendure-solarflow-hyper-2000-winter-vde-reliability"
+      },
+      {
+        "id": "zendure-solarflow-2400-ac",
+        "global_name": "Zendure SolarFlow 2400 AC (+ AB2000S/AB3000X)",
+        "cn_name": "Zendure SolarFlow 2400 AC",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/zendure-solarflow-2400-ac-balkonkraftwerk-reliability"
+      },
+      {
+        "id": "zendure-solarflow-ace-1500",
+        "global_name": "Zendure Ace 1500 (1,500W Bidirectional AC Backup & Tempo Night-Charge Hub for AB2000)",
+        "cn_name": "Zendure Ace 1500",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/zendure-ace-1500-ab2000-tempo-backup-hub-review"
+      },
+      {
+        "id": "zendure-solarflow-hub-2000-ab2000x",
+        "global_name": "Zendure SolarFlow Hub 2000 + AB2000X (1,800W Dual-MPPT Microinverter Retrofit Battery)",
+        "cn_name": "Zendure SolarFlow Hub 2000 + AB2000X",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/zendure-solarflow-hub-2000-ab2000x-cacsi-kit-review"
+      }
+    ],
+    "fit_verdict": "Doubles usable balcony & EDF Option Tempo Red-day storage (from 1.92 kWh to 3.84\u20137.68 kWh) via zero-cable stackable connectors\u2014built-in -20\u00b0C self-heating film and aerosol fire-suppression module keep French/German balconies safe year-round.",
+    "trap_warning": "MIXING AB1000/AB2000/AB3000X & WINTER FROST TRAP: Always verify exact connector stack compatibility (AB3000X pairs with SolarFlow 2400 AC/800 Pro; AB2000S/X stacks across SolarFlow 800, Hyper 2000, Hub 2000 & Ace 1500), and place stacks indoors/sheltered if winter nights stay below -5\u00b0C.",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "coffret-ac-20a-30ma-type-f-nf-c-15-100",
+    "brand": "NF C 15-100/Legrand/Schneider",
+    "part_type": "balcony-solar-bom",
+    "part_type_label": "balcony-solar-bom",
+    "name": "Pre-Wired NF C 15-100 Solar AC Protection Box (Coffret AC Monophas\u00e9 \u00b7 20A Breaker + 30mA Type F High-Immunity RCD + Surge Arrester)",
+    "oem_sku": "Coffret AC 1\u20133 kW Monophas\u00e9 (Disjoncteur 20A + Diff\u00e9rentiel 30mA Type F/A + Parafoudre Type 2)",
+    "price_usd": 149,
+    "replace_cycle": "Permanent NF C 15-100 Art. 551.7.2 dedicated 2.5 mm\u00b2 circuit installation (test 30mA button twice/year)",
+    "compatible_model_count": 9,
+    "compatible_models": [
+      {
+        "id": "zendure-solarflow-hyper-2000",
+        "global_name": "Zendure SolarFlow Hyper 2000 (+ AB2000S)",
+        "cn_name": "Zendure SolarFlow Hyper 2000",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/zendure-solarflow-hyper-2000-winter-vde-reliability"
+      },
+      {
+        "id": "zendure-solarflow-2400-ac",
+        "global_name": "Zendure SolarFlow 2400 AC (+ AB2000S/AB3000X)",
+        "cn_name": "Zendure SolarFlow 2400 AC",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/zendure-solarflow-2400-ac-balkonkraftwerk-reliability"
+      },
+      {
+        "id": "zendure-solarflow-800-pro",
+        "global_name": "Zendure SolarFlow 800 Pro (1.92 kWh \u00b7 4\u00d7 MPPT 2,640W PV \u00b7 800W Grid + 1,000W Off-Grid)",
+        "cn_name": "Zendure SolarFlow 800 Pro",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/zendure-solarflow-800-pro-1920wh-4mppt-nf-c-15-100-review"
+      },
+      {
+        "id": "anker-solix-solarbank-2-ac",
+        "global_name": "Anker SOLIX Solarbank 2 E1600 AC (Bidirectional AC Retrofit + 1,200W Dual-MPPT \u00b7 1.6 kWh)",
+        "cn_name": "Anker SOLIX Solarbank 2 E1600 AC",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/anker-solix-solarbank-2-e1600-ac-bidirectional-tempo-review"
+      },
+      {
+        "id": "ecoflow-stream-ultra",
+        "global_name": "EcoFlow STREAM Ultra (1.92 kWh \u00b7 4\u00d7 MPPT 2,000W PV \u00b7 Dual AC Outlets & AI TOU)",
+        "cn_name": "EcoFlow STREAM Ultra",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/ecoflow-stream-ultra-balcony-solar-ai-tempo-review"
+      },
+      {
+        "id": "hoymiles-ms-a2-2240wh",
+        "global_name": "Hoymiles MS-A2 (2,240 Wh Pure AC-Coupled Fanless IP65 Balcony Battery)",
+        "cn_name": "Hoymiles MS-A2",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/hoymiles-ms-a2-2240wh-ac-coupled-balcony-battery-review"
+      },
+      {
+        "id": "apsystems-ez1-m-ezhi",
+        "global_name": "APsystems EZ1-M/EZHI (800W NF EN 50549-1 Dual-MPPT Microinverter & Hybrid Storage)",
+        "cn_name": "APsystems EZ1-M/EZHI 800W",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/apsystems-ez1-m-ezhi-800w-microinverter-nf-en-50549-review"
+      },
+      {
+        "id": "marstek-jupiter-c-plus",
+        "global_name": "Marstek Jupiter C Plus (2,560 Wh All-in-One \u00b7 4\u00d7 MPPT 2,000W PV \u00b7 800W Inverter + Touchscreen)",
+        "cn_name": "Marstek Jupiter C Plus 2.56kWh",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/marstek-jupiter-c-plus-2560wh-all-in-one-balcony-solar-review"
+      },
+      {
+        "id": "marstek-venus-e",
+        "global_name": "Marstek Venus E (5.12 kWh AC-Speicher)",
+        "cn_name": "Marstek Venus E",
+        "lock_level": "RED",
+        "dossier_url": "https://cnvsglobal.com/model/marstek-venus-e-5kwh-ac-speicher-reliability"
+      }
+    ],
+    "fit_verdict": "Mandatory compliance piece for NF C 15-100 Art. 551.7.2 Tier 2 & Tier 3: protects a dedicated 2.5 mm\u00b2 line for 1,200W\u20132,400W bidirectional batteries (Zendure Hyper 2000, SolarFlow 2400 AC, Marstek Venus E) and Consuel inspections while preventing nuisance inverter RCD trips via Type F high-immunity protection!",
+    "trap_warning": "TYPE AC RCD BLINDING & SHARED-SOCKET OVERLOAD TRAP: Never wire a 1,200W\u20132,400W battery onto a shared 1.5 mm\u00b2 living-room lighting/outlet circuit or a cheap Type AC 30mA breaker (inverter high-frequency leakage requires Type A or Type F 30mA!). Always have a qualified electrician connect inside your panel.",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "aesub-blue-vanishing-3d-scan-spray",
+    "brand": "AESUB/EINSTAR",
+    "part_type": "3d-scanner-bom",
+    "part_type_label": "3d-scanner-bom",
+    "name": "AESUB Blue Sublimating 3D Scanning Spray (400 ml \u00b7 0% TiO2 \u00b7 1\u20132h Scan Window \u00b7 Auto-Vanishes in 4h!)",
+    "oem_sku": "AESUB Blue 400 ml (Pigment-Free & Titanium-Dioxide-Free \u00b7 8\u201315 \u00b5m Matte Coat \u00b7 Zero Cleanup)",
+    "price_usd": 40,
+    "replace_cycle": "High-repeat shop consumable: 1 can covers ~30\u201350 medium parts; keep AESUB Orange for 4\u20138h large flips",
+    "compatible_model_count": 11,
+    "compatible_models": [
+      {
+        "id": "einstar-vega",
+        "global_name": "EINSTAR VEGA (Wireless All-in-One Dual-Mode 3D Scanner \u00b7 32GB RAM \u00b7 Zero PC Required!)",
+        "cn_name": "EINSTAR VEGA",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/einstar-vega-wireless-all-in-one-3d-scanner-review"
+      },
+      {
+        "id": "einstar-rockit",
+        "global_name": "EINSTAR Rockit (Wireless 38-Line Crossed Blue Laser + IR VCSEL Hybrid \u00b7 425g \u00b7 No-Spray Metal)",
+        "cn_name": "EINSTAR Rockit 38+",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/einstar-rockit-38-line-blue-laser-wireless-3d-scanner-review"
+      },
+      {
+        "id": "einstar-2",
+        "global_name": "EINSTAR 2 (Wireless 17-Line Blue Laser + IR VCSEL Hybrid \u00b7 420g \u00b7 Best Value Prosumer)",
+        "cn_name": "EINSTAR 2 17+",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/einstar-2-hybrid-blue-laser-ir-wireless-3d-scanner-review"
+      },
+      {
+        "id": "einstar-ez-go",
+        "global_name": "EINSTAR EZ GO (Entry SHINING 3D Modular Handheld \u00b7 Sub-$1K \u00b7 Verify PC/Mac GPU First!)",
+        "cn_name": "EINSTAR EZ GO",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/einstar-ez-go-shining-3d-vcsel-pc-gpu-requirements-review"
+      },
+      {
+        "id": "revopoint-metrox",
+        "global_name": "Revopoint MetroX (14-Crossed + 7-Parallel Blue Laser Metrology \u00b7 Strict RTX 3060 8GB+ PC!)",
+        "cn_name": "Revopoint MetroX 3D",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/revopoint-metrox-blue-laser-3d-scanner-gpu-vram-review"
+      },
+      {
+        "id": "revopoint-miraco-pro",
+        "global_name": "Revopoint MIRACO Pro (Standalone All-in-One 32GB RAM \u00b7 Quad-Depth Camera \u00b7 Zero PC Needed)",
+        "cn_name": "Revopoint MIRACO Pro 32GB3D",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/revopoint-miraco-pro-standalone-32gb-3d-scanner-review"
+      },
+      {
+        "id": "revopoint-pop-3-plus",
+        "global_name": "Revopoint POP 3 Plus (Dual-Camera IR + Optical Zoom \u00b7 190g \u00b7 Mac M1\u2013M4 & 16GB Friendly)",
+        "cn_name": "Revopoint POP 3 Plus 3D",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/revopoint-pop-3-plus-mac-m1-m4-3d-scanner-review"
+      },
+      {
+        "id": "revopoint-inspire-2",
+        "global_name": "Revopoint INSPIRE 2 (Budget Wireless IR Laser + Structured Light \u00b7 Sub-$500 Maker Entry)",
+        "cn_name": "Revopoint INSPIRE 2 +3D",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/revopoint-inspire-2-budget-wireless-3d-scanner-review"
+      },
+      {
+        "id": "creality-cr-scan-raptor",
+        "global_name": "Creality CR-Scan Raptor (7-Line Blue Laser + NIR Hybrid \u00b7 0.02 mm \u00b7 CN vs Global Software Split!)",
+        "cn_name": "Creality CR-Scan Raptor 7+3D",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/creality-cr-scan-raptor-blue-laser-cn-vs-global-review"
+      },
+      {
+        "id": "creality-cr-scan-otter",
+        "global_name": "Creality CR-Scan Otter (4-Lens Stereo NIR \u00b7 10mm\u20132000mm Range \u00b7 16GB Mac M1\u2013M4 Friendly)",
+        "cn_name": "Creality CR-Scan Otter 3D",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/creality-cr-scan-otter-4-lens-nir-mac-compatibility-review"
+      },
+      {
+        "id": "3dmakerpro-moose",
+        "global_name": "3DMakerpro Moose (AI Visual Tracking Blue-Light \u00b7 $419 Budget \u00b7 JMStudio CN vs Global Split)",
+        "cn_name": "3DMakerpro Moose AI3D",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/3dmakerpro-moose-jmstudio-cn-vs-global-3d-scanner-review"
+      }
+    ],
+    "fit_verdict": "The #1 must-have zero-cleanup 3D scanning consumable for black automotive trim, mirror chrome, clear glass, and dark carbon fiber: sprays an ultra-even 8\u201315 \u00b5m matte white coat that evaporates completely into gas within ~4 hours with ZERO wipe-down!",
+    "trap_warning": "CHALKY TiO2 DEVELOPER SPRAY & DRY SHAMPOO HAZARD: Never spray cheap welding/NDT developer or talcum dry shampoo onto car dashboards, electronics, or precision bearings\u2014titanium dioxide (TiO2) dust permanently contaminates fans/optics and poses inhalation hazards. Always use 100% TiO2-free AESUB Blue (or Orange for 4\u20138h sessions)!",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "einstar-electronic-turntable-3d-scan",
+    "brand": "EINSTAR",
+    "part_type": "3d-scanner-bom",
+    "part_type_label": "3d-scanner-bom",
+    "name": "EINSTAR Electronic 360\u00b0 3D Scanning Turntable (Variable Speed \u00b7 Pre-Dotted Matte Surface for Small Parts)",
+    "oem_sku": "SHINING 3D/EINSTAR Motorized Variable-Speed 3D Scanning Turntable (L/R Direction + Marker Grid)",
+    "price_usd": 159,
+    "replace_cycle": "Permanent workbench hardware; wipe dust off marker dots before small-part scans",
+    "compatible_model_count": 11,
+    "compatible_models": [
+      {
+        "id": "einstar-vega",
+        "global_name": "EINSTAR VEGA (Wireless All-in-One Dual-Mode 3D Scanner \u00b7 32GB RAM \u00b7 Zero PC Required!)",
+        "cn_name": "EINSTAR VEGA",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/einstar-vega-wireless-all-in-one-3d-scanner-review"
+      },
+      {
+        "id": "einstar-rockit",
+        "global_name": "EINSTAR Rockit (Wireless 38-Line Crossed Blue Laser + IR VCSEL Hybrid \u00b7 425g \u00b7 No-Spray Metal)",
+        "cn_name": "EINSTAR Rockit 38+",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/einstar-rockit-38-line-blue-laser-wireless-3d-scanner-review"
+      },
+      {
+        "id": "einstar-2",
+        "global_name": "EINSTAR 2 (Wireless 17-Line Blue Laser + IR VCSEL Hybrid \u00b7 420g \u00b7 Best Value Prosumer)",
+        "cn_name": "EINSTAR 2 17+",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/einstar-2-hybrid-blue-laser-ir-wireless-3d-scanner-review"
+      },
+      {
+        "id": "einstar-ez-go",
+        "global_name": "EINSTAR EZ GO (Entry SHINING 3D Modular Handheld \u00b7 Sub-$1K \u00b7 Verify PC/Mac GPU First!)",
+        "cn_name": "EINSTAR EZ GO",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/einstar-ez-go-shining-3d-vcsel-pc-gpu-requirements-review"
+      },
+      {
+        "id": "revopoint-metrox",
+        "global_name": "Revopoint MetroX (14-Crossed + 7-Parallel Blue Laser Metrology \u00b7 Strict RTX 3060 8GB+ PC!)",
+        "cn_name": "Revopoint MetroX 3D",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/revopoint-metrox-blue-laser-3d-scanner-gpu-vram-review"
+      },
+      {
+        "id": "revopoint-miraco-pro",
+        "global_name": "Revopoint MIRACO Pro (Standalone All-in-One 32GB RAM \u00b7 Quad-Depth Camera \u00b7 Zero PC Needed)",
+        "cn_name": "Revopoint MIRACO Pro 32GB3D",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/revopoint-miraco-pro-standalone-32gb-3d-scanner-review"
+      },
+      {
+        "id": "revopoint-pop-3-plus",
+        "global_name": "Revopoint POP 3 Plus (Dual-Camera IR + Optical Zoom \u00b7 190g \u00b7 Mac M1\u2013M4 & 16GB Friendly)",
+        "cn_name": "Revopoint POP 3 Plus 3D",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/revopoint-pop-3-plus-mac-m1-m4-3d-scanner-review"
+      },
+      {
+        "id": "revopoint-inspire-2",
+        "global_name": "Revopoint INSPIRE 2 (Budget Wireless IR Laser + Structured Light \u00b7 Sub-$500 Maker Entry)",
+        "cn_name": "Revopoint INSPIRE 2 +3D",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/revopoint-inspire-2-budget-wireless-3d-scanner-review"
+      },
+      {
+        "id": "creality-cr-scan-raptor",
+        "global_name": "Creality CR-Scan Raptor (7-Line Blue Laser + NIR Hybrid \u00b7 0.02 mm \u00b7 CN vs Global Software Split!)",
+        "cn_name": "Creality CR-Scan Raptor 7+3D",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/creality-cr-scan-raptor-blue-laser-cn-vs-global-review"
+      },
+      {
+        "id": "creality-cr-scan-otter",
+        "global_name": "Creality CR-Scan Otter (4-Lens Stereo NIR \u00b7 10mm\u20132000mm Range \u00b7 16GB Mac M1\u2013M4 Friendly)",
+        "cn_name": "Creality CR-Scan Otter 3D",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/creality-cr-scan-otter-4-lens-nir-mac-compatibility-review"
+      },
+      {
+        "id": "3dmakerpro-moose",
+        "global_name": "3DMakerpro Moose (AI Visual Tracking Blue-Light \u00b7 $419 Budget \u00b7 JMStudio CN vs Global Split)",
+        "cn_name": "3DMakerpro Moose AI3D",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/3dmakerpro-moose-jmstudio-cn-vs-global-3d-scanner-review"
+      }
+    ],
+    "fit_verdict": "Eliminates tracking drift and jerky hand movement on small-to-medium benchtop objects (10 mm \u2013 300 mm gears, figurines, brackets, electronics): smooth dial-controlled L/R rotation with integrated retro-reflective reference dots works universally across EINSTAR, Revopoint, Creality & 3DMakerpro.",
+    "trap_warning": "CHEAP GLOSSY DISPLAY TURNTABLE TRAP: Generic shiny plastic jewelry turntables wobble at low RPM and reflect infrared/laser patterns back into the sensor, creating ghost double-walls! Use a matte-black low-vibration 3D scanning turntable with recessed marker reference targets.",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  },
+  {
+    "id": "einstar-6mm-magnetic-reflective-markers",
+    "brand": "EINSTAR",
+    "part_type": "3d-scanner-bom",
+    "part_type_label": "3d-scanner-bom",
+    "name": "3D Scanning Magnetic Multi-Face Marker Kit + 6mm High-Reflective Reference Dots (Zero Adhesive Residue!)",
+    "oem_sku": "EINSTAR 3D Scanning Marker Kit (Reusable Magnetic 3D Marker Spheres + 6mm High-Reflective Targets)",
+    "price_usd": 199,
+    "replace_cycle": "Magnetic marker spheres reuse indefinitely; restock 6mm adhesive dots every 20\u201340 large vehicle scans",
+    "compatible_model_count": 11,
+    "compatible_models": [
+      {
+        "id": "einstar-vega",
+        "global_name": "EINSTAR VEGA (Wireless All-in-One Dual-Mode 3D Scanner \u00b7 32GB RAM \u00b7 Zero PC Required!)",
+        "cn_name": "EINSTAR VEGA",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/einstar-vega-wireless-all-in-one-3d-scanner-review"
+      },
+      {
+        "id": "einstar-rockit",
+        "global_name": "EINSTAR Rockit (Wireless 38-Line Crossed Blue Laser + IR VCSEL Hybrid \u00b7 425g \u00b7 No-Spray Metal)",
+        "cn_name": "EINSTAR Rockit 38+",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/einstar-rockit-38-line-blue-laser-wireless-3d-scanner-review"
+      },
+      {
+        "id": "einstar-2",
+        "global_name": "EINSTAR 2 (Wireless 17-Line Blue Laser + IR VCSEL Hybrid \u00b7 420g \u00b7 Best Value Prosumer)",
+        "cn_name": "EINSTAR 2 17+",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/einstar-2-hybrid-blue-laser-ir-wireless-3d-scanner-review"
+      },
+      {
+        "id": "einstar-ez-go",
+        "global_name": "EINSTAR EZ GO (Entry SHINING 3D Modular Handheld \u00b7 Sub-$1K \u00b7 Verify PC/Mac GPU First!)",
+        "cn_name": "EINSTAR EZ GO",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/einstar-ez-go-shining-3d-vcsel-pc-gpu-requirements-review"
+      },
+      {
+        "id": "revopoint-metrox",
+        "global_name": "Revopoint MetroX (14-Crossed + 7-Parallel Blue Laser Metrology \u00b7 Strict RTX 3060 8GB+ PC!)",
+        "cn_name": "Revopoint MetroX 3D",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/revopoint-metrox-blue-laser-3d-scanner-gpu-vram-review"
+      },
+      {
+        "id": "revopoint-miraco-pro",
+        "global_name": "Revopoint MIRACO Pro (Standalone All-in-One 32GB RAM \u00b7 Quad-Depth Camera \u00b7 Zero PC Needed)",
+        "cn_name": "Revopoint MIRACO Pro 32GB3D",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/revopoint-miraco-pro-standalone-32gb-3d-scanner-review"
+      },
+      {
+        "id": "revopoint-pop-3-plus",
+        "global_name": "Revopoint POP 3 Plus (Dual-Camera IR + Optical Zoom \u00b7 190g \u00b7 Mac M1\u2013M4 & 16GB Friendly)",
+        "cn_name": "Revopoint POP 3 Plus 3D",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/revopoint-pop-3-plus-mac-m1-m4-3d-scanner-review"
+      },
+      {
+        "id": "revopoint-inspire-2",
+        "global_name": "Revopoint INSPIRE 2 (Budget Wireless IR Laser + Structured Light \u00b7 Sub-$500 Maker Entry)",
+        "cn_name": "Revopoint INSPIRE 2 +3D",
+        "lock_level": "GREEN",
+        "dossier_url": "https://cnvsglobal.com/model/revopoint-inspire-2-budget-wireless-3d-scanner-review"
+      },
+      {
+        "id": "creality-cr-scan-raptor",
+        "global_name": "Creality CR-Scan Raptor (7-Line Blue Laser + NIR Hybrid \u00b7 0.02 mm \u00b7 CN vs Global Software Split!)",
+        "cn_name": "Creality CR-Scan Raptor 7+3D",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/creality-cr-scan-raptor-blue-laser-cn-vs-global-review"
+      },
+      {
+        "id": "creality-cr-scan-otter",
+        "global_name": "Creality CR-Scan Otter (4-Lens Stereo NIR \u00b7 10mm\u20132000mm Range \u00b7 16GB Mac M1\u2013M4 Friendly)",
+        "cn_name": "Creality CR-Scan Otter 3D",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/creality-cr-scan-otter-4-lens-nir-mac-compatibility-review"
+      },
+      {
+        "id": "3dmakerpro-moose",
+        "global_name": "3DMakerpro Moose (AI Visual Tracking Blue-Light \u00b7 $419 Budget \u00b7 JMStudio CN vs Global Split)",
+        "cn_name": "3DMakerpro Moose AI3D",
+        "lock_level": "YELLOW",
+        "dossier_url": "https://cnvsglobal.com/model/3dmakerpro-moose-jmstudio-cn-vs-global-3d-scanner-review"
+      }
+    ],
+    "fit_verdict": "Essential speed multiplier for blue-laser metrology (EINSTAR Rockit, EINSTAR 2, Revopoint MetroX, Creality Raptor): reusable magnetic multi-angle marker towers snap onto car body panels and machined steel in 30 seconds instead of peeling 80 sticky dots off paintwork!",
+    "trap_warning": "WRONG MARKER INNER DIAMETER TRAP: Blue-laser scanners strictly expect standardized 6mm inner-diameter (10mm outer) retro-reflective glass-bead targets (or 3mm for micro-parts)\u2014cheap non-reflective white paper stickers or mismatched sizes cause instant tracking failure in Laser HD mode!",
+    "calculator_url": "https://cnvsglobal.com/parts-compatibility/"
+  }
+]

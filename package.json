@@ -1,0 +1,36 @@
+{
+  "name": "smart-hardware-region-lock-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency local MCP stdio server auditing 159 China vs. Global smart hardware region locks (+86/IP/220V), 49 cross-gen spare-part BOMs, and residential electrical, HVAC, 12V & wind/snow engineering sizing.",
+  "license": "MIT",
+  "author": "WebToolsBox Labs",
+  "homepage": "https://cnvsglobal.com/report/china-vs-global-hardware-region-lock-index/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kayces/smart-hardware-region-lock-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kayces/smart-hardware-region-lock-mcp/issues"
+  },
+  "bin": {
+    "smart-hardware-region-lock-mcp": "./index.js"
+  },
+  "main": "./index.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "claude-mcp",
+    "cursor-mcp",
+    "smart-home",
+    "region-lock",
+    "hardware-compatibility",
+    "electrical-engineering",
+    "roborock",
+    "bambu-lab",
+    "ev-charging"
+  ]
+}
